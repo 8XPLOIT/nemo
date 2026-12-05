@@ -5,7 +5,7 @@
 
 # KAPTEN NEMO PERSONAL HUB
 
-### Tech Bridger & Light Bringer — Digital Creator & IT Support
+### Tech Bridger & Light Bringer: Digital Creator & IT Support
 
 [![Website](https://img.shields.io/badge/nemospiritgeek.my.id-Live_Site-red?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nemospiritgeek.my.id/)
 [![RSS Feed](https://img.shields.io/badge/RSS-Feed-orange?style=for-the-badge&logo=rss&logoColor=white)](https://nemospiritgeek.my.id/rss.xml)
@@ -13,9 +13,9 @@
 [![Design](https://img.shields.io/badge/design-Dark_UI_%26_Glassmorphism-09090b?style=for-the-badge)]()
 [![License](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)]()
 
-**L. Moh. Banu Pebrianto** · @nemospiritgeek · Kapten Nemo · Lombok, Indonesia
+**L. Moh. Banu Pebrianto** &middot; @nemospiritgeek &middot; Kapten Nemo &middot; Lombok, Indonesia
 
-*Bridging technology and consciousness — crafting innovative, ethical, and impactful digital solutions.*
+*Web development, MikroTik network administration, and digital product design from Lombok, Indonesia.*
 
 </div>
 
@@ -41,14 +41,14 @@
 
 ## Tentang Proyek
 
-**Kapten Nemo Personal Hub** adalah situs portofolio dan pusat tautan personal yang dibangun dengan pendekatan *clean dark UI*, garis pembatas *hairline*, dan aksen merah minimalis (`#dc2626`). Situs ini berfungsi sebagai:
+**Kapten Nemo Personal Hub** adalah situs portofolio dan pusat tautan personal berbasis *dark glassmorphism UI*, garis pembatas *hairline*, dan aksen merah (`#dc2626`). Situs ini berfungsi sebagai:
 
 - Kartu nama digital dan profil profesional (*Tech Bridger & Light Bringer*)
 - Pusat akses cepat ke CV, Bio Link, pembayaran QRIS, dan repositori GitHub
 - Etalase keahlian teknis, layanan, serta portofolio proyek lintas disiplin
 - *Short-link redirect hub* (`link/`) dengan tampilan *frosted glass* yang konsisten
 
-Situs ini menggunakan **Dark Mode** (`#09090b`) sebagai tampilan bawaan dan mendukung **Light Mode** (`#fafafa`) melalui tombol pengalih tema dengan penyimpanan preferensi di `localStorage`.
+Situs ini menggunakan **Dark Mode** (`#09090b`) sebagai tampilan bawaan dan mendukung **Light Mode** (`#f2f3f7`) melalui tombol pengalih tema dengan penyimpanan preferensi di `localStorage`.
 
 **Live Site:** [nemospiritgeek.my.id](https://nemospiritgeek.my.id/)
 
@@ -65,7 +65,7 @@ Situs ini menggunakan **Dark Mode** (`#09090b`) sebagai tampilan bawaan dan mend
 
 **Digital Creator & IT Support**
 
-Lulusan **B.Sc. Computer Science** dari STMIK Lombok Praya dengan pengalaman lebih dari **10 tahun** di bidang IT Security, Graphic Design, Digital Research, Networking, Hardware-Software, dan Machine Learning. Juga aktif mendalami Spiritual Consultation, Divination, Ancient Reading, dan Metaphysics — memadukan disiplin teknologi dan kesadaran untuk membangun solusi digital yang etis dan berdampak.
+Lulusan **B.Sc. Computer Science** dari STMIK Lombok Praya dengan pengalaman lebih dari **10 tahun** di bidang IT Security, Graphic Design, Digital Research, Networking, Hardware-Software, dan Machine Learning. Juga aktif mendalami Spiritual Consultation, Divination, Ancient Reading, dan Metaphysics untuk membangun solusi digital yang etis dan berdampak.
 
 </td>
 <td width="50%" align="center">
@@ -100,24 +100,26 @@ Lulusan **B.Sc. Computer Science** dari STMIK Lombok Praya dengan pengalaman leb
 
 ### Desain & Sistem Tema
 
-- **Surface & Hairline Architecture** — Kartu berpermukaan gelap (`#111114` / `#16161a`) dengan pembatas tipis (`1px solid`) dan efek sorot merah saat di-hover
-- **Frosted Glass Header & Redirect Cards** — Navigasi atas melayang (`backdrop-filter: blur(14px)`) serta kartu *glassmorphism* pada halaman redirect dan QRIS
-- **Dual Theme (Dark & Light)** — Berbasis CSS Custom Properties dengan transisi halus `0.25s` dan persistensi `localStorage`
-- **System Font Stack** — Memanfaatkan font bawaan sistem (`-apple-system`, `SF Pro Display`, `Inter`, `Segoe UI`, `Roboto`) serta `tabular-nums` untuk angka statistik dan persentase
+- **Responsive Hero Reflow**: Pada layar ponsel (`< 640px`), foto profil (`4:3`) tampil di atas diikuti judul dan tombol aksi utama; pada tablet (`640px-1023px`) dan desktop (`>= 1024px`), tata letak beradaptasi ke grid dua kolom asimetris dengan potret `4:5` serta *status dock* kaca buram di bagian bawah bingkai foto.
+- **Animated Ambient Glow & Frosted Glass Diffusion**: Tiga lapis *ambient red glow* (`ambient-orb-top`, `ambient-orb-center`, `ambient-orb-bottom`) bergerak halus menggunakan animasi GPU (`translate3d` & `scale`) di balik lapisan difusi kaca buram transparan (`.ambient-glass-veil`, `backdrop-filter: blur(36px)`), lengkap dengan dukungan `prefers-reduced-motion: reduce`.
+- **Desktop Cyber Solid Cursor**: Kursor kustom khusus perangkat desktop (`@media (hover: hover) and (pointer: fine)`) bergaya *cyber solid minimal* beraksen merah (`#dc2626`) dan putih (`#ffffff`) dengan kontur gelap (`#09090b`), serta state reticle presisi saat mengarah ke tombol dan tautan.
+- **Glass Surface & Hairline Architecture**: Kartu berlapis kaca buram (`.glass-card`, `.glass-tile`) dengan pembatas tipis (`1px solid`) dan efek sorot merah saat di-hover.
+- **Dual Theme (Dark & Light)**: Berbasis CSS Custom Properties (`#09090b` untuk Dark Mode dan `#f2f3f7` untuk Light Mode) dengan persistensi `localStorage`.
+- **System Font Stack**: Memanfaatkan font bawaan sistem (`-apple-system`, `SF Pro Display`, `Inter`, `Segoe UI`, `Roboto`) serta `tabular-nums` untuk angka statistik dan persentase.
 
 ### Interaktivitas & Navigasi
 
-- **Animated Skill Bars** — Batang tingkat keahlian terisi otomatis menggunakan `IntersectionObserver` (`threshold: 0.15`) saat bagian *Skills* terlihat
-- **Active Nav Tracking** — Tautan navigasi aktif ditandai dengan garis bawah merah mengikuti posisi gulir halaman
-- **Responsive Mobile Menu** — Menu drawer vertikal pada perangkat seluler yang otomatis menutup setelah tautan dipilih
-- **Scroll-to-Top Button** — Tombol kembali ke atas muncul otomatis setelah menggulir melewati `360px`
-- **Custom Scrollbar** — Bilah gulir ramping `6px` dengan aksen merah selaras tema
+- **Clean Mobile & Desktop Navigation**: Navigasi atas melayang (`.nav-pill-shell`) dan menu drawer ponsel (`#mobileMenu`) menampilkan label bersih (`About`, `Expertise`, `Skills`, `Work`, `Contact`) tanpa awalan nomor urut, dan otomatis tertutup saat tautan diklik atau tombol `Escape` ditekan.
+- **Animated Skill Bars**: Batang tingkat keahlian terisi otomatis menggunakan `IntersectionObserver` (`threshold: 0.15`) saat bagian *Skills* terlihat.
+- **Active Nav Tracking**: Tautan navigasi aktif ditandai dengan sorotan kapsul merah transparan (`.nav-pill-link.active`) mengikuti posisi gulir halaman.
+- **Scroll-to-Top Button**: Tombol kembali ke atas (`#scrollTop`) muncul otomatis setelah menggulir melewati `360px`.
+- **Custom Scrollbar**: Bilah gulir ramping `6px` dengan aksen merah selaras tema.
 
 ### SEO, Sindikasi & Verifikasi
 
-- **Open Graph & Twitter Card** — Metadata lengkap (`og:title`, `og:description`, `og:image`, `summary_large_image`) untuk pratinjau media sosial
-- **RSS 2.0 Feed** — Terhubung langsung melalui `<link rel="alternate" type="application/rss+xml">` ke `rss.xml`
-- **Domain Verification** — Dukungan verifikasi domain Pinterest (`p:domain_verify` dan `pinterest-d587f.html`)
+- **Open Graph & Twitter Card**: Metadata lengkap (`og:title`, `og:description`, `og:image`, `summary_large_image`) untuk pratinjau media sosial.
+- **RSS 2.0 Feed**: Terhubung langsung melalui `<link rel="alternate" type="application/rss+xml">` ke `rss.xml`.
+- **Domain Verification**: Dukungan verifikasi domain Pinterest (`p:domain_verify` dan `pinterest-d587f.html`).
 
 ---
 
@@ -126,31 +128,29 @@ Lulusan **B.Sc. Computer Science** dari STMIK Lombok Praya dengan pengalaman leb
 Halaman utama (`index.html`) tersusun atas navigasi tetap, **6 section**, dan footer:
 
 ```
-header (#navbar — sticky frosted glass + theme toggle + View CV + mobile menu)
+header (#navbar: sticky frosted glass + theme toggle + View CV + mobile menu tanpa nomor)
 │
 ├── Hero (#hero)
-│   ├── Identitas (@nemospiritgeek · Kapten Nemo · Lombok, Indonesia)
-│   ├── Nama lengkap & tagline "Digital Creator & IT Support"
-│   ├── Deskripsi singkat "Bridging technology and consciousness..."
-│   ├── Tombol CTA: View CV, Bio Link, dan QRIS (qr.html)
-│   └── Kartu foto profil + indikator status "Available for Collaboration"
+│   ├── Kartu foto profil responsif (4:3 mobile / 4:5 desktop) + status dock "Available for Collaboration"
+│   ├── Baris identitas berbatas hairline (@nemospiritgeek · Kapten Nemo · Lombok, Indonesia)
+│   ├── Nama lengkap (L. MOH. BANU PEBRIANTO) & peran "Digital Creator & IT Support"
+│   ├── Ringkasan keahlian "Web development, MikroTik network administration, and digital product design..."
+│   └── Hierarki aksi: View CV (utama), Bio Link (sekunder), dan Support the Community / QRIS (tersier ke qr.html)
 │
 ├── About (#about)
-│   ├── Foto workspace dalam surface card
-│   ├── Narasi latar belakang & pendidikan
-│   ├── Grid informasi (Location, Website, Education, Experience)
-│   ├── 6 focus pills (Adobe Photoshop, Software Maintenance, AI Machine Learning,
-│   │   Hardware Technician, Digital Marketing, Professional Researcher)
-│   └── 4 kartu statistik (∞ Autodidactic, 10+ Years Experience, 7+ Focus Areas, ∞ Curiosity & Improve)
+│   ├── Kolom kiri: Judul "Bridging Tech & Consciousness", ringkasan filosofi kerja, dan 4 kartu statistik
+│   │   (10+ Years Experience, 7+ Focus Areas, ∞ Autodidactic, ∞ Curiosity & Improve)
+│   └── Kolom kanan: Profil lengkap L. Moh. Banu Pebrianto & grid metadata
+│       (Location, Website, Education, Experience)
 │
 ├── Expertise / Services (#services)
-│   ├── 2 kartu fokus utama (01 Core Infrastructure: IT Security & Networking,
-│   │   02 Intelligent Systems: AI & Machine Learning)
+│   ├── 2 kartu fokus utama (01 / CORE INFRASTRUCTURE: IT Security & Networking,
+│   │   02 / INTELLIGENT SYSTEMS: AI & Machine Learning)
 │   └── 4 kartu layanan (03 Graphic Design, 04 Tech Researching,
 │       05 Digital Marketing, 06 Multi Maintenance)
 │
 ├── Skills (#skills)
-│   ├── 8 animated skill bars (2 kolom)
+│   ├── 8 animated skill bars (2 kolom):
 │   │   Adobe Photoshop 92% · Digital Research 89% · IT Security & Networking 88%
 │   │   Hardware & Software 87% · AI & Machine Learning 85% · Digital Marketing 82%
 │   │   Photography & Grading 75% · Software Engineer 70%
@@ -159,19 +159,19 @@ header (#navbar — sticky frosted glass + theme toggle + View CV + mobile menu)
 │
 ├── Portfolio (#portfolio)
 │   ├── 1 Featured Project Card (lebar penuh):
-│   │   01 • Landing Page — Personal Page (8xploit.github.io/kia)
+│   │   01 • Landing Page: Personal Page (8xploit.github.io/kia)
 │   └── 3 Project Cards (grid 3 kolom):
-│       ├── 02 • Destiny Matrix — Tech & Consciousness
-│       ├── 03 • MTgenX — Security & Infrastructure
-│       └── 04 • CyberNET Template — High-tech Customization
+│       ├── 02 • Destiny Matrix: Tech & Consciousness
+│       ├── 03 • MTgenX: Security & Infrastructure
+│       └── 04 • CyberNET Template: High-tech Customization
 │
 ├── Contact (#contact)
-│   ├── Ajakan kolaborasi + tombol View CV & Bio Link
+│   ├── Ajakan kolaborasi "Let's Work Together" + tombol View CV & Bio Link
 │   └── 3 kartu kontak langsung (Email, LinkedIn, GitHub)
 │
 └── Footer
     ├── Daftar Clients & Partners (Kia Maheswari, Mataram IT Eternal, Averantz Avengers)
-    └── Copyright & tautan cepat (RSS Feed, QRIS Payment)
+    └── Copyright & tautan cepat (RSS Feed, Support Us / QRIS Payment)
 ```
 
 ---
@@ -214,12 +214,12 @@ Direktori `link/` berisi **8 halaman redirect** berdesain *Dark Glassmorphism* d
 | Teknologi | Peran | Detail |
 |-----------|-------|--------|
 | **HTML5** | Struktur | Semantic markup, Open Graph, Twitter Card, dan tautan RSS |
-| **CSS3** | Styling | CSS Custom Properties (theming), `backdrop-filter`, keyframes |
+| **CSS3** | Styling | CSS Custom Properties (theming), `backdrop-filter`, keyframes, dan custom SVG desktop cursor |
 | **Tailwind CSS** | Framework CSS | Utility classes via CDN dengan strategi `darkMode: 'class'` |
-| **Vanilla JavaScript** | Interaktivitas | Pengalih tema `localStorage`, `IntersectionObserver`, scroll spy |
+| **Vanilla JavaScript** | Interaktivitas | Pengalih tema `localStorage`, `IntersectionObserver`, scroll spy, dan keyboard `Escape` handler |
 | **Vite (`^5.4.0`)** | Build Tool | Dev server dan bundler produksi + plugin kustom `copyStatic` |
-| **Google Blogger CDN** | Hosting Gambar | Foto profil, foto workspace, dan thumbnail portofolio |
-| **Inline SVG** | Ikonografi | Ikon antarmuka dan favicon data-URI tanpa dependensi eksternal |
+| **Google Blogger CDN** | Hosting Gambar | Foto profil dan thumbnail portofolio |
+| **Inline & Data-URI SVG** | Ikonografi & Kursor | Ikon antarmuka, kursor cyber desktop, dan favicon tanpa dependensi eksternal |
 
 ---
 
@@ -228,7 +228,8 @@ Direktori `link/` berisi **8 halaman redirect** berdesain *Dark Glassmorphism* d
 ```
 nemo-main/
 │
-├── index.html              # Halaman utama portofolio
+├── index.html              # Halaman utama portofolio (versi pengembangan)
+├── README.md               # Dokumentasi proyek tervalidasi
 ├── qr.html                 # Halaman pembayaran QRIS + tombol unduh
 ├── qris.jpg                # Gambar kode QRIS
 ├── rss.xml                 # Sindikasi RSS 2.0 Feed
@@ -239,18 +240,19 @@ nemo-main/
 ├── .gitignore              # Aturan pengecualian Git
 │
 ├── link/                   # Direktori halaman redirect (glassmorphism)
-│   ├── cbwar.html          # → GitHub CyberNET
-│   ├── gumtuts.html        # → Lynk.id Gumroad Blueprint
-│   ├── gumws1.html         # → Gumroad Toddler Worksheets (50+ hal)
-│   ├── gumws2.html         # → Gumroad Toddler Worksheets (100+ hal)
-│   ├── join.html           # → Bolt collaboration link
-│   ├── mdest.html          # → Matrix Destiny web app
-│   ├── mtgen.html          # → MTgenX MikroTik generator
-│   └── mtmonx.html         # → Lynk.id MTmonX
+│   ├── cbwar.html          # -> GitHub CyberNET
+│   ├── gumtuts.html        # -> Lynk.id Gumroad Blueprint
+│   ├── gumws1.html         # -> Gumroad Toddler Worksheets (50+ hal)
+│   ├── gumws2.html         # -> Gumroad Toddler Worksheets (100+ hal)
+│   ├── join.html           # -> Bolt collaboration link
+│   ├── mdest.html          # -> Matrix Destiny web app
+│   ├── mtgen.html          # -> MTgenX MikroTik generator
+│   └── mtmonx.html         # -> Lynk.id MTmonX
 │
-└── dist/                   # Hasil build produksi (vite build)
+└── dist/                   # Hasil build produksi siap deploy
     ├── index.html          # Bundle HTML produksi
     ├── CNAME               # Salinan otomatis CNAME
+    ├── qr.html             # Salinan halaman pembayaran QRIS
     ├── rss.xml             # Salinan otomatis rss.xml
     └── link/               # Salinan otomatis halaman redirect
 ```
@@ -288,10 +290,10 @@ npm run preview
 
 | # | Proyek | Kategori | Link |
 |---|--------|----------|------|
-| 1 | **Personal Page** | Landing Page — Tech & Human Resource Digital Hub | [8xploit.github.io/kia](https://8xploit.github.io/kia/) |
-| 2 | **Destiny Matrix** | Tech & Consciousness — Machine Learning & Metaphysics | [8xploit.github.io/MatrixDestiny](https://8xploit.github.io/MatrixDestiny/) |
-| 3 | **MTgenX** | Security & Infrastructure — MikroTik Generator (RouterOS v6, 100% client-side) | [8xploit.github.io/MTgenX](https://8xploit.github.io/MTgenX/) |
-| 4 | **CyberNET Template** | High-tech Customization — Networking & Professional Interface | [github.com/8XPLOIT/CyberNET](https://github.com/8XPLOIT/CyberNET) |
+| 1 | **Personal Page** | Landing Page: Tech & Human Resource Digital Hub | [8xploit.github.io/kia](https://8xploit.github.io/kia/) |
+| 2 | **Destiny Matrix** | Tech & Consciousness: Machine Learning & Metaphysics | [8xploit.github.io/MatrixDestiny](https://8xploit.github.io/MatrixDestiny/) |
+| 3 | **MTgenX** | Security & Infrastructure: MikroTik Generator (RouterOS v6, 100% client-side) | [8xploit.github.io/MTgenX](https://8xploit.github.io/MTgenX/) |
+| 4 | **CyberNET Template** | High-tech Customization: Networking & Professional Interface | [github.com/8XPLOIT/CyberNET](https://github.com/8XPLOIT/CyberNET) |
 
 **Semua repositori:** [github.com/8XPLOIT?tab=repositories](https://github.com/8XPLOIT?tab=repositories)
 
@@ -319,7 +321,7 @@ npm run preview
 
 ## Lisensi
 
-MIT License — Copyright &copy; 2026 Kapten Nemo · Powered by 8XPLOIT
+MIT License &middot; Copyright &copy; 2026 Kapten Nemo &middot; Powered by 8XPLOIT
 
 ---
 

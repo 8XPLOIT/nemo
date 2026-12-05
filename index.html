@@ -304,6 +304,382 @@
       color: var(--accent-text);
       transform: translateY(-2px);
     }
+
+    :root {
+      --hero-surface: #121216;
+      --hero-surface-hover: #1c1c22;
+      --hero-control-border: #63636b;
+      --hero-dock-bg: rgba(9, 9, 11, 0.80);
+      --hero-dock-border: rgba(250, 250, 250, 0.14);
+      --hero-accent-readable: #f87171;
+      --orb-primary: rgba(220, 38, 38, 0.34);
+      --orb-secondary: rgba(185, 28, 28, 0.28);
+      --orb-tertiary: rgba(248, 113, 113, 0.20);
+      --ambient-veil: linear-gradient(
+        180deg,
+        rgba(9, 9, 11, 0.36) 0%,
+        rgba(9, 9, 11, 0.50) 50%,
+        rgba(9, 9, 11, 0.64) 100%
+      );
+    }
+
+    html.light {
+      --hero-surface: #ffffff;
+      --hero-surface-hover: #f4f4f6;
+      --hero-control-border: #71717a;
+      --hero-dock-bg: rgba(255, 255, 255, 0.86);
+      --hero-dock-border: rgba(9, 9, 11, 0.12);
+      --hero-accent-readable: #b91c1c;
+      --orb-primary: rgba(220, 38, 38, 0.20);
+      --orb-secondary: rgba(239, 68, 68, 0.16);
+      --orb-tertiary: rgba(185, 28, 28, 0.12);
+      --ambient-veil: linear-gradient(
+        180deg,
+        rgba(242, 243, 247, 0.44) 0%,
+        rgba(242, 243, 247, 0.58) 50%,
+        rgba(242, 243, 247, 0.72) 100%
+      );
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      html,
+      body {
+        cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M3 3L19.5 10.2L12.6 12.6L10.2 19.5L3 3Z' fill='%23ffffff' stroke='%2309090b' stroke-width='1.5' stroke-linejoin='miter'/%3E%3Cpath d='M6.4 6.4L14.5 10L10.9 11.2L9.7 14.8L6.4 6.4Z' fill='%23dc2626'/%3E%3Crect x='15.5' y='15.5' width='3.5' height='3.5' fill='%23dc2626' stroke='%2309090b' stroke-width='1'/%3E%3C/svg%3E") 3 3, auto;
+      }
+
+      a[href],
+      button:not(:disabled),
+      summary,
+      select:not(:disabled),
+      label[for],
+      [role="button"]:not([aria-disabled="true"]),
+      input[type="button"]:not(:disabled),
+      input[type="submit"]:not(:disabled),
+      input[type="reset"]:not(:disabled) {
+        cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='26' viewBox='0 0 26 26'%3E%3Cpath d='M4 9V4H9M17 4H22V9M22 17V22H17M9 22H4V17' fill='none' stroke='%2309090b' stroke-width='3.2' stroke-linecap='square'/%3E%3Cpath d='M4 9V4H9M17 4H22V9M22 17V22H17M9 22H4V17' fill='none' stroke='%23dc2626' stroke-width='1.8' stroke-linecap='square'/%3E%3Cpolygon points='13,7.5 18.5,13 13,18.5 7.5,13' fill='%23ffffff' stroke='%2309090b' stroke-width='1.3'/%3E%3Crect x='11.5' y='11.5' width='3' height='3' fill='%23dc2626'/%3E%3C/svg%3E") 13 13, pointer;
+      }
+
+      button:disabled,
+      select:disabled,
+      input:disabled,
+      [aria-disabled="true"] {
+        cursor: not-allowed;
+      }
+    }
+
+    @keyframes ambientDriftTop {
+      0% {
+        transform: translate3d(0, 0, 0) scale(1);
+      }
+      50% {
+        transform: translate3d(-10vw, 12vh, 0) scale(1.14);
+      }
+      100% {
+        transform: translate3d(-4vw, 22vh, 0) scale(0.96);
+      }
+    }
+
+    @keyframes ambientDriftBottom {
+      0% {
+        transform: translate3d(0, 0, 0) scale(1);
+      }
+      50% {
+        transform: translate3d(12vw, -10vh, 0) scale(1.12);
+      }
+      100% {
+        transform: translate3d(6vw, -20vh, 0) scale(0.98);
+      }
+    }
+
+    @keyframes ambientDriftCenter {
+      0% {
+        transform: translate3d(-50%, -50%, 0) scale(0.95);
+      }
+      50% {
+        transform: translate3d(calc(-50% + 9vw), calc(-50% - 7vh), 0) scale(1.15);
+      }
+      100% {
+        transform: translate3d(calc(-50% - 7vw), calc(-50% + 8vh), 0) scale(1.02);
+      }
+    }
+
+    .ambient-orb-top {
+      top: -10%;
+      right: 4%;
+      width: clamp(340px, 44vw, 620px);
+      height: clamp(340px, 44vw, 620px);
+      filter: blur(56px);
+      will-change: transform;
+      animation: ambientDriftTop 18s ease-in-out infinite alternate;
+    }
+
+    .ambient-orb-bottom {
+      bottom: -8%;
+      left: 2%;
+      width: clamp(320px, 42vw, 580px);
+      height: clamp(320px, 42vw, 580px);
+      filter: blur(62px);
+      will-change: transform;
+      animation: ambientDriftBottom 22s ease-in-out infinite alternate;
+    }
+
+    .ambient-orb-center {
+      position: absolute;
+      top: 48%;
+      left: 52%;
+      width: clamp(300px, 40vw, 540px);
+      height: clamp(300px, 40vw, 540px);
+      border-radius: 9999px;
+      background: radial-gradient(circle, var(--orb-tertiary) 0%, transparent 72%);
+      filter: blur(68px);
+      will-change: transform;
+      animation: ambientDriftCenter 25s ease-in-out infinite alternate;
+    }
+
+    .ambient-glass-veil {
+      position: absolute;
+      inset: 0;
+      background: var(--ambient-veil);
+      backdrop-filter: blur(36px) saturate(140%);
+      -webkit-backdrop-filter: blur(36px) saturate(140%);
+    }
+
+    .mobile-link {
+      min-height: 44px;
+      display: flex;
+      align-items: center;
+    }
+
+    .mobile-link:hover {
+      color: var(--text-primary);
+      background-color: var(--glass-subtle-hover);
+    }
+
+    .hero-section {
+      padding: clamp(6.75rem, 11vw, 9.25rem) clamp(1.25rem, 4vw, 2rem) clamp(3.5rem, 6vw, 5.5rem);
+    }
+
+    .hero-shell {
+      max-width: 64rem;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    @media (min-width: 640px) {
+      .hero-shell {
+        grid-template-columns: minmax(0, 1.15fr) 260px;
+        gap: 2.25rem;
+      }
+
+      .hero-content {
+        order: 1;
+      }
+
+      .hero-media {
+        order: 2;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .hero-shell {
+        grid-template-columns: minmax(0, 1.25fr) 340px;
+        gap: 4rem;
+      }
+    }
+
+    .hero-portrait-frame {
+      position: relative;
+      margin: 0;
+      width: 100%;
+      max-width: 24rem;
+      border-radius: 16px;
+      overflow: hidden;
+      background-color: var(--hero-surface);
+      border: 1px solid var(--border-strong);
+    }
+
+    .hero-portrait-frame img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      object-position: center 18%;
+      filter: grayscale(100%) contrast(1.06);
+    }
+
+    @media (min-width: 640px) {
+      .hero-portrait-frame img {
+        aspect-ratio: 4 / 5;
+        object-position: center top;
+      }
+    }
+
+    .hero-status-dock {
+      position: absolute;
+      left: 12px;
+      right: 12px;
+      bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 14px;
+      border-radius: 8px;
+      background-color: var(--hero-dock-bg);
+      backdrop-filter: blur(14px) saturate(160%);
+      -webkit-backdrop-filter: blur(14px) saturate(160%);
+      border: 1px solid var(--hero-dock-border);
+    }
+
+    .hero-status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 9999px;
+      background-color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .hero-status-text {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      letter-spacing: 0.01em;
+    }
+
+    .hero-identity {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem;
+      margin: 0 0 1.25rem;
+      padding-bottom: 0.875rem;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.8125rem;
+      color: var(--text-secondary);
+    }
+
+    .hero-identity-sep {
+      color: var(--hero-accent-readable);
+      font-weight: 700;
+    }
+
+    .hero-heading {
+      margin: 0 0 0.75rem;
+      font-size: clamp(2.15rem, 5.6vw, 3.85rem);
+      font-weight: 800;
+      line-height: 1.04;
+      letter-spacing: -0.025em;
+      color: var(--text-primary);
+    }
+
+    .hero-heading-accent {
+      display: block;
+      color: var(--hero-accent-readable);
+    }
+
+    .hero-role {
+      margin: 0 0 0.875rem;
+      font-size: clamp(1.0625rem, 2vw, 1.25rem);
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .hero-summary {
+      margin: 0 0 1.75rem;
+      max-width: 54ch;
+      font-size: 1rem;
+      line-height: 1.65;
+      color: var(--text-secondary);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    @media (min-width: 480px) {
+      .hero-actions {
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+      }
+    }
+
+    .hero-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.625rem;
+      min-height: 48px;
+      padding: 0 1.375rem;
+      border-radius: 8px;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background-color 0.18s ease, border-color 0.18s ease, transform 0.12s ease;
+    }
+
+    .hero-btn-primary {
+      background-color: var(--accent);
+      color: #ffffff;
+      border: 1px solid var(--accent);
+    }
+
+    .hero-btn-primary:hover {
+      background-color: var(--accent-hover);
+      border-color: var(--accent-hover);
+    }
+
+    .hero-btn-secondary {
+      background-color: var(--hero-surface);
+      color: var(--text-primary);
+      border: 1px solid var(--hero-control-border);
+    }
+
+    .hero-btn-secondary:hover {
+      background-color: var(--hero-surface-hover);
+      border-color: var(--text-primary);
+    }
+
+    .hero-btn:active {
+      transform: translateY(1px);
+    }
+
+    .hero-tertiary {
+      margin-top: 1.25rem;
+      padding-top: 0.875rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .hero-tertiary-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      min-height: 44px;
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      text-decoration: none;
+      transition: color 0.18s ease;
+    }
+
+    .hero-tertiary-link:hover {
+      color: var(--text-primary);
+    }
+
+    .hero-tertiary-arrow {
+      color: var(--hero-accent-readable);
+      transition: transform 0.18s ease;
+    }
+
+    .hero-tertiary-link:hover .hero-tertiary-arrow {
+      transform: translateX(3px);
+    }
+
   </style>
 </head>
 
@@ -311,7 +687,9 @@
 
   <div class="ambient-backdrop" aria-hidden="true">
     <div class="ambient-orb-top"></div>
+    <div class="ambient-orb-center"></div>
     <div class="ambient-orb-bottom"></div>
+    <div class="ambient-glass-veil"></div>
   </div>
 
   <header id="navbar" class="fixed top-4 left-0 right-0 z-50 px-4 sm:px-6">
@@ -356,83 +734,77 @@
 
     <div id="mobileMenu" class="md:hidden max-w-5xl mx-auto">
       <div class="nav-pill-shell rounded-[26px] p-2.5 flex flex-col gap-1 text-sm font-medium">
-        <a href="#about" class="mobile-link rounded-full px-4 py-3 text-body hover:text-main hover:bg-white/5 transition-colors">01 &middot; About</a>
-        <a href="#services" class="mobile-link rounded-full px-4 py-3 text-body hover:text-main hover:bg-white/5 transition-colors">02 &middot; Expertise</a>
-        <a href="#skills" class="mobile-link rounded-full px-4 py-3 text-body hover:text-main hover:bg-white/5 transition-colors">03 &middot; Skills</a>
-        <a href="#portfolio" class="mobile-link rounded-full px-4 py-3 text-body hover:text-main hover:bg-white/5 transition-colors">04 &middot; Work</a>
-        <a href="#contact" class="mobile-link rounded-full px-4 py-3 text-body hover:text-main hover:bg-white/5 transition-colors">05 &middot; Contact</a>
+        <a href="#about" class="mobile-link rounded-full px-4 py-3 text-body transition-colors">About</a>
+        <a href="#services" class="mobile-link rounded-full px-4 py-3 text-body transition-colors">Expertise</a>
+        <a href="#skills" class="mobile-link rounded-full px-4 py-3 text-body transition-colors">Skills</a>
+        <a href="#portfolio" class="mobile-link rounded-full px-4 py-3 text-body transition-colors">Work</a>
+        <a href="#contact" class="mobile-link rounded-full px-4 py-3 text-body transition-colors">Contact</a>
       </div>
     </div>
   </header>
 
   <main class="relative z-10">
-    <section id="hero" class="pt-32 pb-20 sm:pt-40 sm:pb-24 px-5 sm:px-8">
-      <div class="max-w-5xl mx-auto">
-        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-          <div class="lg:col-span-8">
-            <div class="glass-pill inline-flex items-center gap-2 px-4 py-1.5 mb-5">
-              <span class="font-mono text-xs tracking-wide text-body">
-                @nemospiritgeek &middot; Kapten Nemo &middot; Lombok, Indonesia
-              </span>
-            </div>
+    <section id="hero" class="hero-section">
+      <div class="hero-shell">
+        <div class="hero-media">
+          <figure class="hero-portrait-frame">
+            <img
+              src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgOyHc40uUxDor4NeQC-FQ-6domgoq1z-VbiCI583NgcEwtLyXQpG4aRguR4pIhBqIdKmNyKo0f8b8homnph51aUDytZixZMUh-eIFcu2EVvRCDoBRWCub0ZjNMfcXIqEQdlsglTHkq7CnkETJvDO9OcHYSqI1ZD2dJIH3DuRzO-jd8hV2sLFMDRcf0sa8/s1600/Image_6qi3ab6qi3ab6qi3.jpg?w=480&h=480&fit=crop&crop=face"
+              alt="L. Moh. Banu Pebrianto"
+              width="480"
+              height="480"
+              fetchpriority="high"
+            />
+            <figcaption class="hero-status-dock">
+              <span class="hero-status-dot" aria-hidden="true"></span>
+              <span class="hero-status-text">Available for Collaboration</span>
+            </figcaption>
+          </figure>
+        </div>
 
-            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-main leading-[1.08]">
-              L. MOH. BANU <span class="text-brand">PEBRIANTO</span>
-            </h1>
+        <div class="hero-content">
+          <p class="hero-identity">
+            <span>@nemospiritgeek</span>
+            <span class="hero-identity-sep" aria-hidden="true">&middot;</span>
+            <span>Kapten Nemo</span>
+            <span class="hero-identity-sep" aria-hidden="true">&middot;</span>
+            <span>Lombok, Indonesia</span>
+          </p>
 
-            <p class="mt-4 text-lg sm:text-xl font-medium text-main">
-              Digital Creator &amp; IT Support
-            </p>
+          <h1 class="hero-heading">
+            L. MOH. BANU
+            <span class="hero-heading-accent">PEBRIANTO</span>
+          </h1>
 
-            <p class="mt-4 text-body text-base leading-relaxed max-w-2xl">
-              Bridging technology and consciousness: crafting innovative, ethical, and impactful digital solutions from Lombok, Indonesia.
-            </p>
+          <p class="hero-role">
+            Digital Creator &amp; IT Support
+          </p>
 
-            <div class="mt-8 flex flex-wrap items-center gap-3">
-              <a href="https://mataram.my.canva.site/procv-kapten-nemo" target="_blank" rel="noopener noreferrer"
-                class="btn-pill-primary inline-flex items-center justify-center gap-2 text-sm font-semibold px-6 min-h-[46px]">
-                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/>
-                </svg>
-                <span>View CV</span>
-              </a>
+          <p class="hero-summary">
+            Web development, MikroTik network administration, and digital product design from Lombok, Indonesia.
+          </p>
 
-              <a href="https://nemospiritgeek.taplink.id/" target="_blank" rel="noopener noreferrer"
-                class="btn-pill-glass inline-flex items-center justify-center gap-2 text-sm font-semibold px-6 min-h-[46px]">
-                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
-                </svg>
-                <span>Bio Link</span>
-              </a>
+          <div class="hero-actions">
+            <a href="https://mataram.my.canva.site/procv-kapten-nemo" target="_blank" rel="noopener noreferrer" class="hero-btn hero-btn-primary">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/>
+              </svg>
+              <span>View CV</span>
+            </a>
 
-              <a href="qr.html"
-                class="btn-pill-glass inline-flex items-center justify-center gap-2 text-sm font-medium px-5 min-h-[46px]">
-                <span>Support the Community</span>
-              </a>
-            </div>
+            <a href="https://nemospiritgeek.taplink.id/" target="_blank" rel="noopener noreferrer" class="hero-btn hero-btn-secondary">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+              </svg>
+              <span>Bio Link</span>
+            </a>
           </div>
 
-          <div class="lg:col-span-4">
-            <div class="glass-card rounded-[28px] p-4">
-              <div class="overflow-hidden rounded-[20px]">
-                <img
-                  src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgOyHc40uUxDor4NeQC-FQ-6domgoq1z-VbiCI583NgcEwtLyXQpG4aRguR4pIhBqIdKmNyKo0f8b8homnph51aUDytZixZMUh-eIFcu2EVvRCDoBRWCub0ZjNMfcXIqEQdlsglTHkq7CnkETJvDO9OcHYSqI1ZD2dJIH3DuRzO-jd8hV2sLFMDRcf0sa8/s1600/Image_6qi3ab6qi3ab6qi3.jpg?w=480&h=480&fit=crop&crop=face"
-                  alt="L. Moh. Banu Pebrianto"
-                  width="480"
-                  height="480"
-                  fetchpriority="high"
-                  class="w-full aspect-square object-cover"
-                  loading="eager"
-                />
-              </div>
-              <div class="mt-3.5 glass-pill px-4 py-2.5 flex items-center justify-between text-xs">
-                <span class="font-mono text-subtle">STATUS</span>
-                <span class="font-medium text-main inline-flex items-center gap-2">
-                  <span class="w-2 h-2 rounded-full bg-red-500"></span>
-                  Available for Collaboration
-                </span>
-              </div>
-            </div>
+          <div class="hero-tertiary">
+            <a href="qr.html" class="hero-tertiary-link">
+              <span>Support the Community</span>
+              <span class="hero-tertiary-arrow" aria-hidden="true">&rarr;</span>
+            </a>
           </div>
         </div>
       </div>
@@ -471,7 +843,7 @@
           </div>
 
           <div class="lg:col-span-8 glass-card rounded-[28px] p-6 sm:p-8">
-            <h3 class="text-lg font-semibold text-main mb-3">L. Moh. Banu Pebrianto</h3>
+            <h3 class="text-lg font-semibold text-main mb-3">About Me</h3>
             <p class="text-body text-sm sm:text-base leading-relaxed">
               Bachelor of Science in Computer Science from STMIK Lombok Praya. Experienced in IT Security, Graphic Design, Digital Research, Networking, Hardware-Software, and Machine Learning, as well as actively involved in Spiritual Consultation, Divination, Ancient Reading and Metaphysics. Combining technological discipline and consciousness to create innovative, ethical, and impactful mindfulness solutions for the world.
             </p>
