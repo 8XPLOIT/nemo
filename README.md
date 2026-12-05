@@ -15,7 +15,7 @@
 
 **L. Moh. Banu Pebrianto** &middot; @nemospiritgeek &middot; Kapten Nemo &middot; Lombok, Indonesia
 
-*Web development, MikroTik network administration, and digital product design from Lombok, Indonesia.*
+*Bridging technology and consciousness: crafting innovative, ethical, and impactful digital solutions from Lombok, Indonesia.*
 
 </div>
 
@@ -100,20 +100,21 @@ Lulusan **B.Sc. Computer Science** dari STMIK Lombok Praya dengan pengalaman leb
 
 ### Desain & Sistem Tema
 
-- **Responsive Hero Reflow**: Pada layar ponsel (`< 640px`), foto profil (`4:3`) tampil di atas diikuti judul dan tombol aksi utama; pada tablet (`640px-1023px`) dan desktop (`>= 1024px`), tata letak beradaptasi ke grid dua kolom asimetris dengan potret `4:5` serta *status dock* kaca buram di bagian bawah bingkai foto.
+- **Centered Editorial Hero**: Komposisi hero terpusat menampilkan potret lingkaran berukuran besar (`200px-248px`) dengan framing wajah tajam dan efek *crimson pulse halo* (`.hero-avatar-pulse` & `.hero-avatar-pulse-ring`) di belakang bingkai foto, lencana status *Available for Collaboration*, tipografi nama dua warna (`L. MOH. BANU` + `PEBRIANTO`), identitas `@nemospiritgeek · Kapten Nemo`, peran profesional, deskripsi ringkas, dua tombol pil sejajar (`VIEW CV` dan `BIO LINK`), serta indikator gulir chevron ke bagian *About*.
 - **Animated Ambient Glow & Frosted Glass Diffusion**: Tiga lapis *ambient red glow* (`ambient-orb-top`, `ambient-orb-center`, `ambient-orb-bottom`) bergerak halus menggunakan animasi GPU (`translate3d` & `scale`) di balik lapisan difusi kaca buram transparan (`.ambient-glass-veil`, `backdrop-filter: blur(36px)`), lengkap dengan dukungan `prefers-reduced-motion: reduce`.
 - **Desktop Cyber Solid Cursor**: Kursor kustom khusus perangkat desktop (`@media (hover: hover) and (pointer: fine)`) bergaya *cyber solid minimal* beraksen merah (`#dc2626`) dan putih (`#ffffff`) dengan kontur gelap (`#09090b`), serta state reticle presisi saat mengarah ke tombol dan tautan.
 - **Glass Surface & Hairline Architecture**: Kartu berlapis kaca buram (`.glass-card`, `.glass-tile`) dengan pembatas tipis (`1px solid`) dan efek sorot merah saat di-hover.
 - **Dual Theme (Dark & Light)**: Berbasis CSS Custom Properties (`#09090b` untuk Dark Mode dan `#f2f3f7` untuk Light Mode) dengan persistensi `localStorage`.
 - **System Font Stack**: Memanfaatkan font bawaan sistem (`-apple-system`, `SF Pro Display`, `Inter`, `Segoe UI`, `Roboto`) serta `tabular-nums` untuk angka statistik dan persentase.
 
-### Interaktivitas & Navigasi
+### Interaktivitas & Transisi Gulir Premium
 
-- **Clean Mobile & Desktop Navigation**: Navigasi atas melayang (`.nav-pill-shell`) dan menu drawer ponsel (`#mobileMenu`) menampilkan label bersih (`About`, `Expertise`, `Skills`, `Work`, `Contact`) tanpa awalan nomor urut, dan otomatis tertutup saat tautan diklik atau tombol `Escape` ditekan.
+- **Premium Eased Anchor Scrolling & Section Arrival**: Klik pada tautan navigasi desktop, menu mobile, chevron hero, maupun tombol kembali ke atas menggunakan interpolasi kubik (`easeInOutCubic` via `requestAnimationFrame`) dengan kalkulasi offset navbar tetap serta efek transisi kedatangan section (`.is-nav-arrived`).
+- **Staggered Section & Card Scroll-Reveal**: Elemen pada setiap section (`#hero`, `#about`, `#services`, `#skills`, `#portfolio`, `#contact`, `footer`) muncul bertahap secara halus menggunakan `IntersectionObserver` dan kurva `cubic-bezier(0.22, 1, 0.36, 1)`, lengkap dengan dukungan penuh `prefers-reduced-motion: reduce`.
+- **Top Scroll Progress Bar**: Indikator progres gulir tipis `2px` (`#scrollProgress`) di tepi atas layar yang bergerak halus mengikuti posisi baca halaman.
+- **Clean Mobile & Desktop Navigation with Pulsing Bolt Emblem**: Navigasi atas melayang (`.nav-pill-shell`) menampilkan ikon petir merah beranimasi *pulse* (`.brand-bolt-icon`) di samping nama **Kapten Nemo**, serta tautan bersih (`About`, `Expertise`, `Skills`, `Work`, `Contact`) tanpa awalan nomor urut pada menu desktop maupun drawer ponsel (`#mobileMenu`).
 - **Animated Skill Bars**: Batang tingkat keahlian terisi otomatis menggunakan `IntersectionObserver` (`threshold: 0.15`) saat bagian *Skills* terlihat.
-- **Active Nav Tracking**: Tautan navigasi aktif ditandai dengan sorotan kapsul merah transparan (`.nav-pill-link.active`) mengikuti posisi gulir halaman.
-- **Scroll-to-Top Button**: Tombol kembali ke atas (`#scrollTop`) muncul otomatis setelah menggulir melewati `360px`.
-- **Custom Scrollbar**: Bilah gulir ramping `6px` dengan aksen merah selaras tema.
+- **Active Nav Tracking**: Tautan navigasi aktif pada desktop dan mobile ditandai otomatis mengikuti posisi gulir halaman.
 
 ### SEO, Sindikasi & Verifikasi
 
@@ -125,17 +126,19 @@ Lulusan **B.Sc. Computer Science** dari STMIK Lombok Praya dengan pengalaman leb
 
 ## Struktur Halaman
 
-Halaman utama (`index.html`) tersusun atas navigasi tetap, **6 section**, dan footer:
+Halaman utama (`index.html`) tersusun atas bilah progres gulir, navigasi tetap, **6 section**, dan footer:
 
 ```
 header (#navbar: sticky frosted glass + theme toggle + View CV + mobile menu tanpa nomor)
 │
 ├── Hero (#hero)
-│   ├── Kartu foto profil responsif (4:3 mobile / 4:5 desktop) + status dock "Available for Collaboration"
-│   ├── Baris identitas berbatas hairline (@nemospiritgeek · Kapten Nemo · Lombok, Indonesia)
-│   ├── Nama lengkap (L. MOH. BANU PEBRIANTO) & peran "Digital Creator & IT Support"
-│   ├── Ringkasan keahlian "Web development, MikroTik network administration, and digital product design..."
-│   └── Hierarki aksi: View CV (utama), Bio Link (sekunder), dan Support the Community / QRIS (tersier ke qr.html)
+│   ├── Potret lingkaran besar (200px-248px) dengan efek pulse halo merah di latar belakang
+│   ├── Pil status "Available for Collaboration" dengan titik hijau aktif
+│   ├── Judul utama "L. MOH. BANU PEBRIANTO" (putih & aksen merah)
+│   ├── Handle "@nemospiritgeek · Kapten Nemo" & peran "Digital Creator & IT Support"
+│   ├── Ringkasan "Bridging technology and consciousness: crafting innovative, ethical, and impactful digital solutions from Lombok, Indonesia."
+│   ├── Dua tombol pil utama sejajar: VIEW CV & BIO LINK
+│   └── Ikon chevron gulir halus menuju #about
 │
 ├── About (#about)
 │   ├── Kolom kiri: Judul "Bridging Tech & Consciousness", ringkasan filosofi kerja, dan 4 kartu statistik
@@ -216,7 +219,7 @@ Direktori `link/` berisi **8 halaman redirect** berdesain *Dark Glassmorphism* d
 | **HTML5** | Struktur | Semantic markup, Open Graph, Twitter Card, dan tautan RSS |
 | **CSS3** | Styling | CSS Custom Properties (theming), `backdrop-filter`, keyframes, dan custom SVG desktop cursor |
 | **Tailwind CSS** | Framework CSS | Utility classes via CDN dengan strategi `darkMode: 'class'` |
-| **Vanilla JavaScript** | Interaktivitas | Pengalih tema `localStorage`, `IntersectionObserver`, scroll spy, dan keyboard `Escape` handler |
+| **Vanilla JavaScript** | Interaktivitas | Eased anchor scrolling, `IntersectionObserver` scroll-reveal, scroll progress, dan pengalih tema `localStorage` |
 | **Vite (`^5.4.0`)** | Build Tool | Dev server dan bundler produksi + plugin kustom `copyStatic` |
 | **Google Blogger CDN** | Hosting Gambar | Foto profil dan thumbnail portofolio |
 | **Inline & Data-URI SVG** | Ikonografi & Kursor | Ikon antarmuka, kursor cyber desktop, dan favicon tanpa dependensi eksternal |
