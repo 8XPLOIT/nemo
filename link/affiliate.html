@@ -1,0 +1,1789 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta content="d587ffd5e8166a77f78649f499ff04fa" name="p:domain_verify">
+    <meta name="description" content="Panduan lengkap memulai Online Affiliate Programs dari nol: Facebook, Instagram, Threads, Pinterest, Taplink.id, dan Shopee Affiliate oleh Kapten Nemo.">
+    <title>ONLINE AFFILIATE PROGRAMS · Tips &amp; Tricks by Kapten Nemo</title>
+    <style>
+        :root {
+            --bg-base: #09090b;
+            --bg-surface: #131318;
+            --bg-surface-elevated: #1b1b22;
+            --bg-glass: rgba(18, 18, 23, 0.82);
+            --border-subtle: rgba(255, 255, 255, 0.11);
+            --border-strong: rgba(255, 255, 255, 0.2);
+            --text-primary: #ffffff;
+            --text-secondary: #d4d4d8;
+            --text-muted: #a1a1aa;
+            --accent: #dc2626;
+            --accent-hover: #b91c1c;
+            --accent-soft: rgba(220, 38, 38, 0.16);
+            --accent-border: rgba(248, 113, 113, 0.35);
+            --focus-ring: #f87171;
+            --radius-sm: 0.625rem;
+            --radius-md: 1rem;
+            --radius-lg: 1.5rem;
+            --radius-pill: 9999px;
+            --header-height: 4.5rem;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: calc(var(--header-height) + 1.5rem);
+            background-color: var(--bg-base);
+            color: var(--text-primary);
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            -webkit-text-size-adjust: 100%;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background-color: var(--bg-base);
+            color: var(--text-primary);
+            position: relative;
+            overflow-x: clip;
+        }
+
+        /* Ambient crimson glow accents (strictly 2 focal background glows) */
+        .ambient-glow-top {
+            position: fixed;
+            top: -7rem;
+            left: 50%;
+            transform: translateX(-50%);
+            width: min(34rem, 88vw);
+            height: min(22rem, 60vw);
+            background: radial-gradient(circle, rgba(220, 38, 38, 0.22) 0%, transparent 70%);
+            border-radius: 50%;
+            filter: blur(80px);
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .ambient-glow-bottom {
+            position: fixed;
+            bottom: -6rem;
+            right: 10%;
+            width: min(22rem, 70vw);
+            height: min(22rem, 70vw);
+            background: radial-gradient(circle, rgba(185, 28, 28, 0.16) 0%, transparent 70%);
+            border-radius: 50%;
+            filter: blur(88px);
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        /* Skip link for keyboard users */
+        .skip-link {
+            position: absolute;
+            top: -100px;
+            left: 1rem;
+            z-index: 200;
+            background-color: var(--accent);
+            color: var(--text-primary);
+            padding: 0.75rem 1.25rem;
+            border-radius: var(--radius-sm);
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .skip-link:focus {
+            top: 0.75rem;
+            outline: 2px solid var(--focus-ring);
+            outline-offset: 3px;
+        }
+
+        /* Interactive base affordances */
+        a[href],
+        button,
+        summary,
+        select,
+        label[for],
+        [role="button"] {
+            cursor: pointer;
+        }
+
+        button:disabled {
+            cursor: not-allowed;
+            opacity: 0.55;
+        }
+
+        :focus-visible {
+            outline: 2px solid var(--focus-ring);
+            outline-offset: 3px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1120px;
+            margin: 0 auto;
+            padding-inline: clamp(1rem, 3.5vw, 2rem);
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Centered Floating Sticky Header Navigation */
+        .site-header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            padding: 0.65rem clamp(0.75rem, 2.5vw, 1.5rem) 0;
+            pointer-events: none;
+        }
+
+        .header-shell {
+            pointer-events: auto;
+            width: 100%;
+            max-width: 960px;
+            margin: 0 auto;
+            background: var(--bg-glass);
+            backdrop-filter: blur(20px) saturate(165%);
+            -webkit-backdrop-filter: blur(20px) saturate(165%);
+            border: 1px solid var(--border-strong);
+            border-radius: var(--radius-lg);
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14), 0 16px 36px -12px rgba(0, 0, 0, 0.75);
+            padding-inline: clamp(0.85rem, 2.2vw, 1.35rem);
+        }
+
+        .header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: clamp(0.75rem, 2vw, 1.5rem);
+            min-height: 3.85rem;
+        }
+
+        @media (max-width: 859px) {
+            .header-inner {
+                justify-content: space-between;
+            }
+        }
+
+        .brand-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            color: var(--text-primary);
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 1.08rem;
+            letter-spacing: -0.02em;
+            min-height: 44px;
+            padding: 0.25rem 0.45rem;
+            border-radius: var(--radius-sm);
+            transition: color 0.18s ease, transform 0.18s ease;
+        }
+
+        .brand-link:hover {
+            color: #fecaca;
+        }
+
+        /* Standalone SVG lightning icon without box wrapper */
+        .brand-bolt {
+            width: 1.35rem;
+            height: 1.35rem;
+            display: block;
+            flex-shrink: 0;
+            color: #ef4444;
+            filter: drop-shadow(0 0 6px rgba(239, 68, 68, 0.55));
+            transform-origin: center;
+        }
+
+        @keyframes lightningPulse {
+            0% {
+                transform: scale(1);
+                color: #ef4444;
+                filter: drop-shadow(0 0 4px rgba(239, 68, 68, 0.45));
+            }
+            55% {
+                transform: scale(1.16);
+                color: #f87171;
+                filter: drop-shadow(0 0 11px rgba(248, 113, 113, 0.92));
+            }
+            100% {
+                transform: scale(1);
+                color: #ef4444;
+                filter: drop-shadow(0 0 4px rgba(239, 68, 68, 0.45));
+            }
+        }
+
+        .brand-bolt.is-pulsing {
+            animation: lightningPulse 2.1s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+
+        .nav-divider {
+            display: none;
+            width: 1px;
+            height: 1.4rem;
+            background-color: var(--border-strong);
+        }
+
+        .nav-desktop {
+            display: none;
+            align-items: center;
+            justify-content: center;
+            gap: 0.25rem;
+        }
+
+        .nav-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 44px;
+            padding: 0.5rem 0.85rem;
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-size: 0.91rem;
+            font-weight: 500;
+            border-radius: var(--radius-sm);
+            transition: color 0.18s ease, background-color 0.18s ease;
+        }
+
+        .nav-link:hover {
+            color: var(--text-primary);
+            background-color: rgba(255, 255, 255, 0.07);
+        }
+
+        .nav-bonus-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 44px;
+            padding: 0.5rem 1.05rem;
+            margin-left: 0.35rem;
+            background-color: var(--accent);
+            color: var(--text-primary);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            border-radius: var(--radius-pill);
+            font-family: inherit;
+            font-size: 0.83rem;
+            font-weight: 700;
+            letter-spacing: 0.02em;
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22);
+            transition: background-color 0.18s ease, transform 0.18s ease;
+        }
+
+        .nav-bonus-btn:hover {
+            background-color: var(--accent-hover);
+            transform: translateY(-1px);
+        }
+
+        .nav-bonus-btn:active {
+            transform: translateY(0);
+        }
+
+        .mobile-menu-toggle {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.45rem;
+            min-height: 44px;
+            min-width: 44px;
+            padding: 0.5rem 0.95rem;
+            background-color: var(--bg-surface-elevated);
+            color: var(--text-primary);
+            border: 1px solid var(--border-strong);
+            border-radius: var(--radius-sm);
+            font-family: inherit;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        .mobile-menu-toggle:hover {
+            background-color: #24242d;
+        }
+
+        .mobile-nav-panel {
+            display: none;
+            border-top: 1px solid var(--border-subtle);
+            padding: 0.75rem 0 1rem;
+        }
+
+        .mobile-nav-panel.is-open {
+            display: block;
+        }
+
+        .mobile-nav-list {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.4rem;
+        }
+
+        .mobile-nav-list .nav-link {
+            width: 100%;
+            justify-content: center;
+        }
+
+        .mobile-nav-list .nav-bonus-btn {
+            width: 100%;
+            margin-left: 0;
+            margin-top: 0.35rem;
+        }
+
+        @media (min-width: 860px) {
+            .nav-divider {
+                display: block;
+            }
+            .nav-desktop {
+                display: flex;
+            }
+            .mobile-menu-toggle,
+            .mobile-nav-panel {
+                display: none !important;
+            }
+        }
+
+        /* Centered Page Hero Header */
+        .hero {
+            padding-block: clamp(2.25rem, 5.5vw, 4.25rem) clamp(2rem, 4vw, 3rem);
+        }
+
+        .hero-card {
+            position: relative;
+            text-align: center;
+            background: linear-gradient(175deg, rgba(26, 26, 34, 0.94) 0%, rgba(14, 14, 19, 0.98) 100%);
+            border: 1px solid var(--border-strong);
+            border-radius: var(--radius-lg);
+            padding: clamp(2.15rem, 5vw, 3.75rem) clamp(1.25rem, 4vw, 3rem);
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.15), 0 28px 54px -18px rgba(0, 0, 0, 0.72);
+            overflow: hidden;
+        }
+
+        .hero-card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: min(14rem, 48%);
+            height: 3px;
+            background: linear-gradient(90deg, transparent 0%, #ef4444 50%, transparent 100%);
+        }
+
+        .hero-author {
+            margin: 0 0 0.75rem 0;
+            color: #fca5a5;
+            font-size: 0.98rem;
+            font-weight: 700;
+            letter-spacing: 0.03em;
+        }
+
+        .hero h1 {
+            margin: 0 auto 1.1rem auto;
+            max-width: 22ch;
+            font-size: clamp(2rem, 4.8vw, 3.35rem);
+            font-weight: 850;
+            line-height: 1.12;
+            letter-spacing: -0.03em;
+            color: var(--text-primary);
+        }
+
+        .hero-lead {
+            margin: 0 auto 2rem auto;
+            max-width: 64ch;
+            color: var(--text-secondary);
+            font-size: clamp(1rem, 1.5vw, 1.125rem);
+            line-height: 1.7;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 0.85rem;
+        }
+
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 48px;
+            padding: 0.85rem 1.65rem;
+            background-color: var(--accent);
+            color: var(--text-primary);
+            text-decoration: none;
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            border-radius: var(--radius-pill);
+            font-family: inherit;
+            font-size: 0.96rem;
+            font-weight: 600;
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 10px 24px -6px rgba(220, 38, 38, 0.42);
+            transition: background-color 0.2s ease, transform 0.2s ease;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-hover);
+            transform: translateY(-2px);
+        }
+
+        .btn-primary:active {
+            transform: translateY(0);
+        }
+
+        .btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 48px;
+            padding: 0.85rem 1.5rem;
+            background-color: var(--bg-surface-elevated);
+            color: var(--text-primary);
+            text-decoration: none;
+            border: 1px solid var(--border-strong);
+            border-radius: var(--radius-pill);
+            font-family: inherit;
+            font-size: 0.96rem;
+            font-weight: 600;
+            transition: background-color 0.2s ease, border-color 0.2s ease;
+        }
+
+        .btn-secondary:hover {
+            background-color: #25252e;
+            border-color: rgba(255, 255, 255, 0.32);
+        }
+
+        /* Section Rhythm & Centered Headers */
+        .section-block {
+            padding-block: clamp(2.25rem, 5vw, 3.75rem);
+        }
+
+        .section-header {
+            text-align: center;
+            margin: 0 auto clamp(1.75rem, 3.5vw, 2.5rem) auto;
+            max-width: 66ch;
+        }
+
+        .section-step-tag {
+            display: inline-block;
+            margin: 0 0 0.5rem 0;
+            color: #fca5a5;
+            font-size: 0.86rem;
+            font-weight: 700;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+        }
+
+        .section-header h2 {
+            margin: 0 0 0.65rem 0;
+            font-size: clamp(1.45rem, 3vw, 2.05rem);
+            font-weight: 750;
+            line-height: 1.24;
+            letter-spacing: -0.025em;
+            color: var(--text-primary);
+        }
+
+        .section-header p {
+            margin: 0;
+            color: var(--text-secondary);
+            font-size: 1rem;
+            line-height: 1.65;
+        }
+
+        /* 6-Platform Shortcut Grid: 1 col mobile -> 2 col tablet -> 3 col desktop */
+        .platform-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.125rem;
+        }
+
+        @media (min-width: 640px) {
+            .platform-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .platform-grid {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+            }
+        }
+
+        .platform-card {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            background-color: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-md);
+            padding: 1.4rem;
+            transition: border-color 0.2s ease, transform 0.2s ease;
+        }
+
+        .platform-card:hover {
+            border-color: var(--border-strong);
+            transform: translateY(-2px);
+        }
+
+        .platform-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem;
+            margin-bottom: 0.85rem;
+        }
+
+        .platform-name {
+            margin: 0;
+            font-size: 1.18rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            letter-spacing: -0.015em;
+        }
+
+        .platform-role {
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: #fca5a5;
+            background-color: var(--accent-soft);
+            border: 1px solid var(--accent-border);
+            padding: 0.24rem 0.65rem;
+            border-radius: var(--radius-sm);
+            white-space: nowrap;
+        }
+
+        .platform-desc {
+            margin: 0 0 1.25rem 0;
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            line-height: 1.62;
+        }
+
+        .platform-action {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            min-height: 46px;
+            padding: 0.7rem 1.1rem;
+            background-color: var(--accent);
+            color: var(--text-primary);
+            text-decoration: none;
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            border-radius: var(--radius-sm);
+            font-size: 0.94rem;
+            font-weight: 600;
+            transition: background-color 0.18s ease;
+        }
+
+        .platform-action:hover {
+            background-color: var(--accent-hover);
+        }
+
+        /* Role Architecture Layout (2-column split on desktop) */
+        .roles-layout {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.125rem;
+        }
+
+        @media (min-width: 768px) {
+            .roles-layout {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        .role-panel {
+            background-color: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-md);
+            padding: 1.5rem;
+        }
+
+        .role-panel.is-highlight {
+            background-color: #171316;
+            border-color: var(--accent-border);
+        }
+
+        .role-number {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 2rem;
+            height: 2rem;
+            border-radius: var(--radius-sm);
+            background-color: var(--accent-soft);
+            border: 1px solid var(--accent-border);
+            color: #fca5a5;
+            font-weight: 700;
+            font-size: 0.9rem;
+            margin-bottom: 0.85rem;
+        }
+
+        .role-panel h3 {
+            margin: 0 0 0.55rem 0;
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .role-panel p {
+            margin: 0;
+            color: var(--text-secondary);
+            font-size: 0.96rem;
+            line-height: 1.65;
+        }
+
+        /* Beginner Step-by-Step Timeline */
+        .steps-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .step-row {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 0.75rem;
+            background-color: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-md);
+            padding: 1.35rem 1.5rem;
+        }
+
+        @media (min-width: 680px) {
+            .step-row {
+                grid-template-columns: 11rem 1fr;
+                align-items: start;
+                gap: 1.25rem;
+            }
+        }
+
+        .step-label {
+            font-size: 0.9rem;
+            font-weight: 700;
+            color: #fca5a5;
+            padding-top: 0.15rem;
+        }
+
+        .step-body h3 {
+            margin: 0 0 0.45rem 0;
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .step-body p {
+            margin: 0;
+            color: var(--text-secondary);
+            font-size: 0.96rem;
+            line-height: 1.65;
+        }
+
+        /* Bonus Trigger Box before Footer */
+        .bonus-trigger-box {
+            margin-top: 1rem;
+            background: linear-gradient(155deg, #191316 0%, #121216 100%);
+            border: 1px solid var(--accent-border);
+            border-radius: var(--radius-lg);
+            padding: clamp(1.5rem, 4vw, 2.5rem);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: 1.25rem;
+        }
+
+        .bonus-trigger-copy h2 {
+            margin: 0 0 0.45rem 0;
+            font-size: clamp(1.3rem, 2.6vw, 1.7rem);
+            font-weight: 750;
+            color: var(--text-primary);
+        }
+
+        .bonus-trigger-copy p {
+            margin: 0 auto;
+            max-width: 58ch;
+            color: var(--text-secondary);
+            font-size: 0.96rem;
+        }
+
+        .bonus-toggle-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 50px;
+            padding: 0.9rem 1.85rem;
+            background-color: var(--accent);
+            color: var(--text-primary);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            border-radius: var(--radius-pill);
+            font-family: inherit;
+            font-size: 0.96rem;
+            font-weight: 700;
+            letter-spacing: 0.02em;
+            white-space: nowrap;
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.24), 0 12px 28px -8px rgba(220, 38, 38, 0.48);
+            transition: background-color 0.2s ease, transform 0.2s ease;
+        }
+
+        .bonus-toggle-btn:hover {
+            background-color: var(--accent-hover);
+            transform: translateY(-2px);
+        }
+
+        .bonus-toggle-btn:active {
+            transform: translateY(0);
+        }
+
+        /* Hidden Bonus Section (Revealed on clicking TUTORIAL REMOTE WORK) */
+        .bonus-section {
+            margin-top: 1.75rem;
+            background-color: #101015;
+            border: 1px solid var(--border-strong);
+            border-radius: var(--radius-lg);
+            padding: clamp(1.5rem, 4vw, 2.5rem);
+        }
+
+        .bonus-section[hidden] {
+            display: none;
+        }
+
+        .bonus-title-bar {
+            text-align: center;
+            border-bottom: 1px solid var(--border-subtle);
+            padding-bottom: 1.25rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .bonus-title-bar h2 {
+            margin: 0 0 0.5rem 0;
+            font-size: clamp(1.35rem, 3vw, 1.9rem);
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            color: var(--text-primary);
+        }
+
+        .bonus-title-bar p {
+            margin: 0 auto;
+            max-width: 62ch;
+            color: var(--text-secondary);
+            font-size: 0.96rem;
+        }
+
+        /* Filter & Search Controls inside Bonus Starterpack */
+        .starterpack-controls {
+            display: flex;
+            flex-direction: column;
+            gap: 0.85rem;
+            margin-bottom: 1.5rem;
+        }
+
+        @media (min-width: 768px) {
+            .starterpack-controls {
+                flex-direction: row;
+                align-items: flex-end;
+                justify-content: space-between;
+            }
+        }
+
+        .filter-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .filter-btn {
+            min-height: 44px;
+            padding: 0.5rem 0.95rem;
+            background-color: var(--bg-surface-elevated);
+            color: var(--text-secondary);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-sm);
+            font-family: inherit;
+            font-size: 0.88rem;
+            font-weight: 600;
+            transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+        }
+
+        .filter-btn:hover {
+            color: var(--text-primary);
+            border-color: var(--border-strong);
+        }
+
+        .filter-btn[aria-pressed="true"] {
+            background-color: var(--accent);
+            color: var(--text-primary);
+            border-color: var(--accent);
+        }
+
+        .search-field-wrap {
+            display: flex;
+            flex-direction: column;
+            gap: 0.3rem;
+            min-width: min(100%, 260px);
+        }
+
+        .search-field-wrap label {
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: var(--text-muted);
+        }
+
+        .search-input {
+            min-height: 44px;
+            padding: 0.55rem 0.85rem;
+            background-color: var(--bg-surface);
+            color: var(--text-primary);
+            border: 1px solid var(--border-strong);
+            border-radius: var(--radius-sm);
+            font-family: inherit;
+            font-size: 0.92rem;
+        }
+
+        .search-input::placeholder {
+            color: var(--text-muted);
+        }
+
+        .starterpack-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1rem;
+        }
+
+        @media (min-width: 640px) {
+            .starterpack-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .starterpack-grid {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+            }
+        }
+
+        .starter-card {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            background-color: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-md);
+            padding: 1.25rem;
+        }
+
+        .starter-card[hidden] {
+            display: none;
+        }
+
+        .starter-card h3 {
+            margin: 0 0 0.5rem 0;
+            font-size: 1.06rem;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .starter-card p {
+            margin: 0 0 1.1rem 0;
+            color: var(--text-secondary);
+            font-size: 0.92rem;
+            line-height: 1.58;
+        }
+
+        .starter-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            min-height: 44px;
+            padding: 0.6rem 0.95rem;
+            background-color: var(--bg-surface-elevated);
+            color: var(--text-primary);
+            text-decoration: none;
+            border: 1px solid var(--border-strong);
+            border-radius: var(--radius-sm);
+            font-size: 0.9rem;
+            font-weight: 600;
+            transition: background-color 0.16s ease, border-color 0.16s ease;
+        }
+
+        .starter-link:hover {
+            background-color: var(--accent);
+            border-color: var(--accent);
+        }
+
+        .empty-filter-state {
+            background-color: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-md);
+            padding: 1.5rem;
+            text-align: center;
+            color: var(--text-secondary);
+        }
+
+        .empty-filter-state[hidden] {
+            display: none;
+        }
+
+        /* Remote Work Step by Step Block inside Bonus */
+        .remote-steps-box {
+            margin-top: 2.25rem;
+            padding-top: 1.75rem;
+            border-top: 1px solid var(--border-subtle);
+        }
+
+        .remote-steps-box h3 {
+            margin: 0 0 1rem 0;
+            text-align: center;
+            font-size: clamp(1.25rem, 2.5vw, 1.6rem);
+            font-weight: 750;
+            color: var(--text-primary);
+        }
+
+        .remote-checklist {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 0.75rem;
+        }
+
+        @media (min-width: 768px) {
+            .remote-checklist {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        .remote-checklist li {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.75rem;
+            background-color: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-sm);
+            padding: 1rem 1.1rem;
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            line-height: 1.58;
+        }
+
+        .check-num {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            width: 1.65rem;
+            height: 1.65rem;
+            border-radius: var(--radius-sm);
+            background-color: var(--accent);
+            color: var(--text-primary);
+            font-size: 0.82rem;
+            font-weight: 700;
+            margin-top: 0.1rem;
+        }
+
+        /* Centered Footer */
+        .site-footer {
+            margin-top: clamp(2.5rem, 6vw, 4.5rem);
+            border-top: 1px solid var(--border-subtle);
+            background-color: #070709;
+            padding-block: 2rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .footer-inner {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: 0.85rem;
+        }
+
+        .footer-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0.5rem 1.35rem;
+        }
+
+        .footer-links a {
+            display: inline-flex;
+            align-items: center;
+            min-height: 44px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-size: 0.9rem;
+        }
+
+        .footer-links a:hover {
+            color: var(--text-primary);
+        }
+
+        .footer-copy {
+            margin: 0;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        /* Floating Scroll to Top Button */
+        .scroll-top-btn {
+            position: fixed;
+            right: 1.25rem;
+            bottom: 1.25rem;
+            z-index: 90;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.4rem;
+            min-width: 48px;
+            min-height: 48px;
+            padding: 0.65rem 1rem;
+            background-color: var(--accent);
+            color: var(--text-primary);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: var(--radius-pill);
+            font-family: inherit;
+            font-size: 0.88rem;
+            font-weight: 700;
+            box-shadow: 0 12px 26px -6px rgba(0, 0, 0, 0.75);
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(10px);
+            transition: opacity 0.22s ease, transform 0.22s ease, visibility 0.22s ease, background-color 0.18s ease;
+        }
+
+        .scroll-top-btn.is-visible {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        .scroll-top-btn:hover {
+            background-color: var(--accent-hover);
+        }
+
+        /* Text & Block Reveal Transitions (matches MOTION 2 & respects reduced motion) */
+        @media (prefers-reduced-motion: no-preference) {
+            .reveal-item {
+                opacity: 0;
+                transform: translateY(14px);
+                transition: opacity 0.45s ease, transform 0.45s ease;
+            }
+
+            .reveal-item.is-revealed {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+            .brand-bolt.is-pulsing {
+                animation: none;
+            }
+            .reveal-item {
+                opacity: 1;
+                transform: none;
+                transition: none;
+            }
+            .scroll-top-btn,
+            .btn-primary,
+            .platform-card {
+                transition: none;
+            }
+        }
+    </style>
+</head>
+<body id="top">
+    <a href="#main-content" class="skip-link">Langsung ke isi panduan</a>
+    <div class="ambient-glow-top" aria-hidden="true"></div>
+    <div class="ambient-glow-bottom" aria-hidden="true"></div>
+
+    <header class="site-header">
+        <div class="header-shell">
+            <div class="header-inner">
+                <a href="https://8xploit.github.io/nemo" class="brand-link" aria-label="Kapten Nemo - Kunjungi halaman utama 8XPLOIT">
+                    <svg class="brand-bolt is-pulsing" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M13.5 2L4.5 13.5h6.25L9.5 22l9.5-11.5h-6.25L13.5 2z" />
+                    </svg>
+                    <span>Kapten Nemo</span>
+                </a>
+
+                <span class="nav-divider" aria-hidden="true"></span>
+
+                <nav class="nav-desktop" aria-label="Navigasi utama">
+                    <a href="#shortcut-akun" class="nav-link">Shortcut Akun</a>
+                    <a href="#cara-kerja" class="nav-link">Cara Kerja</a>
+                    <a href="#urutan-praktik" class="nav-link">Urutan Praktik</a>
+                    <button type="button" class="nav-bonus-btn" data-bonus-trigger aria-expanded="false" aria-controls="bonus-remote-work">
+                        TUTORIAL REMOTE WORK
+                    </button>
+                </nav>
+
+                <button type="button" class="mobile-menu-toggle" id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileNavPanel">
+                    <span>Menu</span>
+                </button>
+            </div>
+
+            <nav id="mobileNavPanel" class="mobile-nav-panel" aria-label="Navigasi seluler">
+                <div class="mobile-nav-list">
+                    <a href="#shortcut-akun" class="nav-link">Shortcut Akun</a>
+                    <a href="#cara-kerja" class="nav-link">Cara Kerja</a>
+                    <a href="#urutan-praktik" class="nav-link">Urutan Praktik</a>
+                    <button type="button" class="nav-bonus-btn" data-bonus-trigger aria-expanded="false" aria-controls="bonus-remote-work">
+                        REMOTE WORK
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content" class="container">
+        <section class="hero">
+            <div class="hero-card reveal-item">
+                <p class="hero-author">Tips &amp; Tricks by Kapten Nemo</p>
+                <h1>ONLINE AFFILIATE PROGRAMS</h1>
+                <p class="hero-lead">
+                    Panduan paling sederhana dari nol untuk mulai menghasilkan komisi online tanpa modal iklan. Kamu cukup menyiapkan 6 akun gratis di bawah, menyusun katalog link produk Shopee Affiliate di Taplink.id, lalu rutin membagikan postingan promosi ke Threads dan Pinterest.
+                </p>
+                <div class="hero-actions">
+                    <a href="#shortcut-akun" class="btn-primary">Mulai Buka 6 Akun</a>
+                    <a href="#cara-kerja" class="btn-secondary">Pahami Alur Kerjanya</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="shortcut-akun" class="section-block" aria-labelledby="heading-shortcut">
+            <div class="section-header reveal-item">
+                <p class="section-step-tag">Bagian 1 · Persiapan Akun</p>
+                <h2 id="heading-shortcut">Login atau Daftar 6 Platform Utama</h2>
+                <p>
+                    Klik tombol pada tiap kartu untuk membuka halaman resmi di tab browser baru. Jika kamu sudah punya akun, silakan langsung login. Jika belum punya akun, daftar dulu secara gratis sampai semua akun aktif.
+                </p>
+            </div>
+
+            <div class="platform-grid">
+                <article class="platform-card reveal-item">
+                    <div>
+                        <div class="platform-top">
+                            <h3 class="platform-name">Facebook</h3>
+                            <span class="platform-role">Sumber Konten</span>
+                        </div>
+                        <p class="platform-desc">
+                            Buka Facebook dan login ke akunmu, atau daftar akun baru kalau belum punya. Gunakan Facebook untuk mencari ide produk yang sedang ramai dicari orang serta contoh kalimat jualan yang mudah dipahami pembeli.
+                        </p>
+                    </div>
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="platform-action">
+                        Buka Facebook
+                    </a>
+                </article>
+
+                <article class="platform-card reveal-item">
+                    <div>
+                        <div class="platform-top">
+                            <h3 class="platform-name">Instagram</h3>
+                            <span class="platform-role">Sumber Konten</span>
+                        </div>
+                        <p class="platform-desc">
+                            Buka Instagram dan login, atau daftar akun baru jika belum punya. Instagram menjadi gudang referensi foto, video pendek, dan gaya penyajian produk. Akun Instagram ini juga dipakai untuk masuk ke Threads.
+                        </p>
+                    </div>
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="platform-action">
+                        Buka Instagram
+                    </a>
+                </article>
+
+                <article class="platform-card reveal-item">
+                    <div>
+                        <div class="platform-top">
+                            <h3 class="platform-name">Threads</h3>
+                            <span class="platform-role">Promosi Gratis</span>
+                        </div>
+                        <p class="platform-desc">
+                            Buka Threads dan login memakai akun Instagram milikmu, atau daftar dulu jika belum punya. Threads adalah tempat kita menulis postingan singkat dan menaruh link produk agar dilihat banyak calon pembeli secara gratis.
+                        </p>
+                    </div>
+                    <a href="https://www.threads.net/" target="_blank" rel="noopener noreferrer" class="platform-action">
+                        Buka Threads
+                    </a>
+                </article>
+
+                <article class="platform-card reveal-item">
+                    <div>
+                        <div class="platform-top">
+                            <h3 class="platform-name">Pinterest</h3>
+                            <span class="platform-role">Promosi Gratis</span>
+                        </div>
+                        <p class="platform-desc">
+                            Buka Pinterest dan login, atau daftar gratis jika belum punya akun. Di Pinterest, orang sering mencari inspirasi barang sebelum membeli. Setiap gambar yang kamu unggah bisa langsung dipasang link produk atau link katalogmu.
+                        </p>
+                    </div>
+                    <a href="https://id.pinterest.com/" target="_blank" rel="noopener noreferrer" class="platform-action">
+                        Buka Pinterest
+                    </a>
+                </article>
+
+                <article class="platform-card reveal-item">
+                    <div>
+                        <div class="platform-top">
+                            <h3 class="platform-name">Taplink.id</h3>
+                            <span class="platform-role">Katalog Link</span>
+                        </div>
+                        <p class="platform-desc">
+                            Buka Taplink.id dan buat akun baru jika belum punya. Bayangkan Taplink.id sebagai rak etalase digital tempat kamu mengumpulkan semua link produk Shopee Affiliate dalam satu halaman yang rapi.
+                        </p>
+                    </div>
+                    <a href="https://taplink.id/" target="_blank" rel="noopener noreferrer" class="platform-action">
+                        Buka Taplink.id
+                    </a>
+                </article>
+
+                <article class="platform-card reveal-item">
+                    <div>
+                        <div class="platform-top">
+                            <h3 class="platform-name">Shopee Affiliate</h3>
+                            <span class="platform-role">Link Produk</span>
+                        </div>
+                        <p class="platform-desc">
+                            Buka halaman Shopee Affiliate dan daftar jika belum bergabung. Di sinilah kamu mengambil link khusus produk Shopee. Setiap kali ada orang membeli lewat link tersebut, kamu mendapatkan komisi.
+                        </p>
+                    </div>
+                    <a href="https://affiliate.shopee.co.id/" target="_blank" rel="noopener noreferrer" class="platform-action">
+                        Buka Shopee Affiliate
+                    </a>
+                </article>
+            </div>
+        </section>
+
+        <section id="cara-kerja" class="section-block" aria-labelledby="heading-roles">
+            <div class="section-header reveal-item">
+                <p class="section-step-tag">Bagian 2 · Pembagian Tugas</p>
+                <h2 id="heading-roles">Fungsi Masing-Masing Platform dengan Bahasa Sederhana</h2>
+                <p>
+                    Supaya tidak bingung harus melakukan apa di tiap aplikasi, ingat pembagian tugas empat kelompok ini. Setiap platform punya peran yang saling melengkapi.
+                </p>
+            </div>
+
+            <div class="roles-layout">
+                <article class="role-panel reveal-item">
+                    <span class="role-number">1</span>
+                    <h3>Facebook &amp; Instagram: Sumber Bahan Konten</h3>
+                    <p>
+                        Kamu tidak perlu bingung memikirkan ide dari nol setiap hari. Gunakan Facebook dan Instagram untuk melihat produk apa yang sedang banyak diminati, membaca pertanyaan calon pembeli, dan mengambil inspirasi visual atau penjelasan manfaat produk.
+                    </p>
+                </article>
+
+                <article class="role-panel reveal-item">
+                    <span class="role-number">2</span>
+                    <h3>Shopee Affiliate: Tempat Mengambil Link Produk</h3>
+                    <p>
+                        Setelah menemukan produk yang ingin dipromosikan, masuk ke Shopee Affiliate dan cari barang tersebut. Salin link affiliate milikmu sendiri. Link inilah yang menjadi pencatat komisi otomatis ketika pembeli melakukan transaksi.
+                    </p>
+                </article>
+
+                <article class="role-panel reveal-item">
+                    <span class="role-number">3</span>
+                    <h3>Taplink.id: Rumah Katalog Link Produk</h3>
+                    <p>
+                        Jika kamu mempromosikan banyak produk sekaligus, menaruh semuanya satu per satu di profil akan terlihat berantakan. Kumpulkan semua link produk Shopee Affiliate ke dalam satu halaman Taplink.id agar pembeli tinggal memilih barang yang mereka cari.
+                    </p>
+                </article>
+
+                <article class="role-panel is-highlight reveal-item">
+                    <span class="role-number">4</span>
+                    <h3>Threads &amp; Pinterest: Alat Promosi Gratis</h3>
+                    <p>
+                        Threads dan Pinterest bertugas mendatangkan calon pembeli tanpa perlu membayar iklan. Cukup posting rutin di kedua platform ini dan sertakan link produk Shopee Affiliate langsung atau link halaman katalog Taplink.id milikmu.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section id="urutan-praktik" class="section-block" aria-labelledby="heading-sequence">
+            <div class="section-header reveal-item">
+                <p class="section-step-tag">Bagian 3 · Rutinitas Harian</p>
+                <h2 id="heading-sequence">Urutan Langkah Praktik dari Nol Sampai Rutin Promosi</h2>
+                <p>
+                    Ikuti lima urutan di bawah ini secara berurutan. Setelah langkah 1 sampai 3 selesai sekali di awal, kamu tinggal mengulang langkah 4 dan 5 setiap hari.
+                </p>
+            </div>
+
+            <div class="steps-stack">
+                <article class="step-row reveal-item">
+                    <div class="step-label">Langkah 01</div>
+                    <div class="step-body">
+                        <h3>Login atau Daftar Semua Akun Terlebih Dahulu</h3>
+                        <p>
+                            Buka satu per satu link Facebook, Instagram, Threads, Pinterest, Taplink.id, dan Shopee Affiliate di bagian atas halaman ini. Pastikan semuanya sudah login dan siap dipakai.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="step-row reveal-item">
+                    <div class="step-label">Langkah 02</div>
+                    <div class="step-body">
+                        <h3>Pilih Produk &amp; Salin Link di Shopee Affiliate</h3>
+                        <p>
+                            Cari produk yang bermanfaat dan punya penilaian toko yang baik di Shopee Affiliate. Salin link produk tersebut untuk disimpan ke katalog.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="step-row reveal-item">
+                    <div class="step-label">Langkah 03</div>
+                    <div class="step-body">
+                        <h3>Susun Link Produk ke Halaman Taplink.id</h3>
+                        <p>
+                            Masuk ke Taplink.id, buat tombol link baru, tempel link produk Shopee Affiliate tadi, lalu beri nama tombol yang jelas agar orang langsung tahu isi link tersebut.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="step-row reveal-item">
+                    <div class="step-label">Langkah 04</div>
+                    <div class="step-body">
+                        <h3>Siapkan Bahan Konten dari Facebook &amp; Instagram</h3>
+                        <p>
+                            Ambil ide kata-kata dan referensi visual produk dari Facebook atau Instagram. Tulis keterangan yang jujur, singkat, dan menjelaskan masalah apa yang bisa dibantu oleh produk tersebut.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="step-row reveal-item">
+                    <div class="step-label">Langkah 05</div>
+                    <div class="step-body">
+                        <h3>Ulangi Langkah Promosi di Threads dan Pinterest</h3>
+                        <p>
+                            Posting bahan konten tadi ke Threads dan Pinterest sambil menyertakan link produk Shopee atau link katalog Taplink.id. Ulangi langkah posting ke Threads dan Pinterest ini secara rutin agar jangkauan calon pembelimu terus meluas setiap hari.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Bonus Menu Trigger before Footer -->
+        <section class="section-block" aria-labelledby="heading-bonus-cta">
+            <div class="bonus-trigger-box reveal-item">
+                <div class="bonus-trigger-copy">
+                    <h2 id="heading-bonus-cta">Menu Bonus: Panduan &amp; Daftar Situs Remote Work</h2>
+                    <p>
+                        Ingin menambah sumber penghasilan jarak jauh selain affiliate? Klik tombol di bawah untuk membuka daftar lengkap website remote work beserta urutan langkah memulainya.
+                    </p>
+                </div>
+                <button type="button" class="bonus-toggle-btn" id="mainBonusBtn" data-bonus-trigger aria-expanded="false" aria-controls="bonus-remote-work">
+                    TUTORIAL REMOTE WORK
+                </button>
+            </div>
+
+            <!-- Hidden Bonus Content (Only visible after clicking TUTORIAL REMOTE WORK) -->
+            <section id="bonus-remote-work" class="bonus-section" hidden aria-labelledby="heading-starterpack">
+                <div class="bonus-title-bar">
+                    <h2 id="heading-starterpack">REMOTE WORK WEBSITE STARTERPACK</h2>
+                    <p>
+                        Kumpulan situs dompet digital, email bisnis, pelatihan AI, proyek suara, hingga platform penjualan karya digital yang siap kamu buka langsung di tab baru.
+                    </p>
+                </div>
+
+                <div class="starterpack-controls">
+                    <div class="filter-group" role="group" aria-label="Filter kategori website">
+                        <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">Semua (20)</button>
+                        <button type="button" class="filter-btn" data-filter="wallet" aria-pressed="false">Dompet &amp; Email</button>
+                        <button type="button" class="filter-btn" data-filter="remote" aria-pressed="false">Kerja AI &amp; Remote</button>
+                        <button type="button" class="filter-btn" data-filter="voice" aria-pressed="false">Rekam Suara</button>
+                        <button type="button" class="filter-btn" data-filter="creator" aria-pressed="false">Kreator &amp; Jualan</button>
+                    </div>
+
+                    <div class="search-field-wrap">
+                        <label for="starterSearch">Cari nama atau fungsi platform</label>
+                        <input type="search" id="starterSearch" class="search-input" placeholder="Contoh: WISE, suara, novel, foto...">
+                    </div>
+                </div>
+
+                <div id="starterpackGrid" class="starterpack-grid">
+                    <article class="starter-card" data-category="wallet">
+                        <div>
+                            <h3>Proton Mail</h3>
+                            <p>Untuk email khusus bisnis atau freelancermu. Layanan surel (email) terenkripsi yang berfokus pada privasi dan keamanan data pengguna.</p>
+                        </div>
+                        <a href="https://mail.proton.me/u/1/inbox" target="_blank" rel="noopener noreferrer" class="starter-link">Buka Proton Mail</a>
+                    </article>
+
+                    <article class="starter-card" data-category="wallet">
+                        <div>
+                            <h3>WISE</h3>
+                            <p>Layanan pengiriman uang antarnegara dengan biaya rendah dan menggunakan nilai tukar pasar nyata.</p>
+                        </div>
+                        <a href="https://wise.com/invite/dlpc/lmohbanup1" target="_blank" rel="noopener noreferrer" class="starter-link">Buka WISE</a>
+                    </article>
+
+                    <article class="starter-card" data-category="wallet">
+                        <div>
+                            <h3>Airtm</h3>
+                            <p>Dompet digital global yang memungkinkan pengguna menyimpan saldo dalam nilai dolar AS dan memfasilitasi pertukaran mata uang lokal.</p>
+                        </div>
+                        <a href="https://www.airtm.com/en/" target="_blank" rel="noopener noreferrer" class="starter-link">Buka Airtm</a>
+                    </article>
+
+                    <article class="starter-card" data-category="creator">
+                        <div>
+                            <h3>Pinterest</h3>
+                            <p>Media sosial berbasis visual untuk mencari ide, inspirasi desain, resep, dan gaya hidup.</p>
+                        </div>
+                        <a href="https://id.pinterest.com/" target="_blank" rel="noopener noreferrer" class="starter-link">Buka Pinterest</a>
+                    </article>
+
+                    <article class="starter-card" data-category="remote">
+                        <div>
+                            <h3>Turing</h3>
+                            <p>Platform rekrutmen yang menghubungkan pengembang perangkat lunak (developer) dari seluruh dunia dengan pekerjaan jarak jauh di perusahaan teknologi.</p>
+                        </div>
+                        <a href="https://work.turing.com/r/QB9AFbYpiA" target="_blank" rel="noopener noreferrer" class="starter-link">Buka Turing</a>
+                    </article>
+
+                    <article class="starter-card" data-category="remote">
+                        <div>
+                            <h3>Mercor</h3>
+                            <p>Platform pencarian kerja jarak jauh yang sering berfokus pada pekerjaan di bidang kecerdasan buatan (AI) dan teknologi.</p>
+                        </div>
+                        <a href="https://t.mercor.com/7Hj9X" target="_blank" rel="noopener noreferrer" class="starter-link">Buka Mercor</a>
+                    </article>
+
+                    <article class="starter-card" data-category="remote">
+                        <div>
+                            <h3>uTest</h3>
+                            <p>Komunitas pekerja lepas untuk penguji perangkat lunak (QA tester) yang dibayar untuk menemukan bug pada aplikasi dan situs web.</p>
+                        </div>
+                        <a href="https://www.utest.com/" target="_blank" rel="noopener noreferrer" class="starter-link">Buka uTest</a>
+                    </article>
+
+                    <article class="starter-card" data-category="remote">
+                        <div>
+                            <h3>SME Careers by Superannotate</h3>
+                            <p>Portal lowongan pekerjaan dari Superannotate yang menawarkan tugas anotasi data dan pelatihan AI untuk para ahli materi pelajaran (SME).</p>
+                        </div>
+                        <a href="https://sme.careers/apply" target="_blank" rel="noopener noreferrer" class="starter-link">Buka SME Careers</a>
+                    </article>
+
+                    <article class="starter-card" data-category="voice">
+                        <div>
+                            <h3>Babel Audio</h3>
+                            <p>Platform tugas mikro yang membayar pekerja untuk merekam suara mereka guna melatih model kecerdasan buatan.</p>
+                        </div>
+                        <a href="https://dashboard.babel.audio/sign-up?referrer=1HH754lISgSYqKXpNyjUiw.-HZp8lTz&amp;referrerName=L." target="_blank" rel="noopener noreferrer" class="starter-link">Buka Babel Audio</a>
+                    </article>
+
+                    <article class="starter-card" data-category="creator">
+                        <div>
+                            <h3>Etsy Seller</h3>
+                            <p>Halaman dasbor untuk penjual di Etsy, sebuah lokapasar global untuk menjual barang kerajinan tangan, karya seni, dan barang antik.</p>
+                        </div>
+                        <a href="https://www.etsy.com/" target="_blank" rel="noopener noreferrer" class="starter-link">Buka Etsy Seller</a>
+                    </article>
+
+                    <article class="starter-card" data-category="creator">
+                        <div>
+                            <h3>Gumroad</h3>
+                            <p>Platform e-commerce bagi para kreator untuk menjual produk digital seperti e-book, kursus, atau perangkat lunak langsung ke audiens mereka.</p>
+                        </div>
+                        <a href="https://gumroad.com/" target="_blank" rel="noopener noreferrer" class="starter-link">Buka Gumroad</a>
+                    </article>
+
+                    <article class="starter-card" data-category="creator">
+                        <div>
+                            <h3>LYNK</h3>
+                            <p>Layanan pembuat tautan bio (link-in-bio) dan situs web mikro yang sering digunakan kreator Indonesia untuk memamerkan portofolio dan berbisnis.</p>
+                        </div>
+                        <a href="https://lynk.id/a/4612125914/qzdw6jyy7p2q" target="_blank" rel="noopener noreferrer" class="starter-link">Buka LYNK</a>
+                    </article>
+
+                    <article class="starter-card" data-category="voice">
+                        <div>
+                            <h3>MargVoice</h3>
+                            <p>Platform proyek perekaman suara freelance yang biasanya digunakan untuk pengumpulan data linguistik dan pelatihan machine learning.</p>
+                        </div>
+                        <a href="https://margvoice.com/" target="_blank" rel="noopener noreferrer" class="starter-link">Buka MargVoice</a>
+                    </article>
+
+                    <article class="starter-card" data-category="remote">
+                        <div>
+                            <h3>Mindrift</h3>
+                            <p>Platform micro-tasking dari Toloka di mana pengguna dapat menghasilkan uang dengan menyelesaikan tugas-tugas pemrosesan data dan pelatihan AI.</p>
+                        </div>
+                        <a href="https://mindrift.toloka.ai/explore" target="_blank" rel="noopener noreferrer" class="starter-link">Buka Mindrift</a>
+                    </article>
+
+                    <article class="starter-card" data-category="voice">
+                        <div>
+                            <h3>DMK Voice Recording</h3>
+                            <p>Platform berbasis di Indonesia yang berfokus pada pengumpulan sampel suara atau layanan voice-over lokal.</p>
+                        </div>
+                        <a href="https://voice.dmk.co.id/beranda/" target="_blank" rel="noopener noreferrer" class="starter-link">Buka DMK Voice</a>
+                    </article>
+
+                    <article class="starter-card" data-category="creator">
+                        <div>
+                            <h3>KBM Writer</h3>
+                            <p>Halaman penulisan untuk Komunitas Bisa Menulis (KBM) App, sebuah platform tempat penulis Indonesia bisa menerbitkan novel dan mendapatkan royalti.</p>
+                        </div>
+                        <a href="https://write.kbm.id/" target="_blank" rel="noopener noreferrer" class="starter-link">Buka KBM Writer</a>
+                    </article>
+
+                    <article class="starter-card" data-category="creator">
+                        <div>
+                            <h3>Adobe Stock Contributor</h3>
+                            <p>Dasbor bagi fotografer dan desainer grafis untuk menjual foto, ilustrasi, atau vektor mereka secara lisensi kepada pengguna Adobe.</p>
+                        </div>
+                        <a href="https://contributor.stock.adobe.com/en/portfolio" target="_blank" rel="noopener noreferrer" class="starter-link">Buka Adobe Stock</a>
+                    </article>
+
+                    <article class="starter-card" data-category="creator">
+                        <div>
+                            <h3>Shutterstock Contributor</h3>
+                            <p>Halaman manajemen portofolio bagi pembuat konten visual untuk mengunggah dan memonetisasi karya foto atau video mereka di Shutterstock.</p>
+                        </div>
+                        <a href="https://submit.shutterstock.com/id/dashboard" target="_blank" rel="noopener noreferrer" class="starter-link">Buka Shutterstock</a>
+                    </article>
+
+                    <article class="starter-card" data-category="remote">
+                        <div>
+                            <h3>micro1 Referral</h3>
+                            <p>Halaman program rujukan dari micro1, mesin perekrutan AI, tempat pengguna dapat merekomendasikan talenta teknologi dan mendapatkan komisi.</p>
+                        </div>
+                        <a href="https://refer.micro1.ai/dashboard" target="_blank" rel="noopener noreferrer" class="starter-link">Buka micro1 Referral</a>
+                    </article>
+
+                    <article class="starter-card" data-category="creator">
+                        <div>
+                            <h3>QuarterFull</h3>
+                            <p>Platform publikasi atau toko buku digital yang berfokus pada distribusi karya tulis dan cerita.</p>
+                        </div>
+                        <a href="https://quarterfull.io/bookstore" target="_blank" rel="noopener noreferrer" class="starter-link">Buka QuarterFull</a>
+                    </article>
+                </div>
+
+                <div id="starterEmptyState" class="empty-filter-state" hidden>
+                    <p>Tidak ada platform yang cocok dengan kata kunci pencarianmu. Coba kata lain atau pilih filter "Semua (20)".</p>
+                </div>
+
+                <div class="remote-steps-box">
+                    <h3>Step by Step Memulai Remote Work</h3>
+                    <ul class="remote-checklist">
+                        <li>
+                            <span class="check-num" aria-hidden="true">1</span>
+                            <span><strong>Bikin dompet digital:</strong> Siapkan akun AIRTM, WISE, dan rekening bank Indonesia bebas, lalu langsung lakukan verifikasi KTP agar siap menerima pembayaran.</span>
+                        </li>
+                        <li>
+                            <span class="check-num" aria-hidden="true">2</span>
+                            <span><strong>Email khusus bisnis:</strong> Buat dan gunakan Proton Mail khusus untuk pendaftaran kerja remote dan komunikasi profesional.</span>
+                        </li>
+                        <li>
+                            <span class="check-num" aria-hidden="true">3</span>
+                            <span><strong>Tugas rekam suara AI:</strong> Gunakan MargVoice untuk melatih AI dengan tugas rekam suara, atau pakai Babel Audio sebagai alternatif.</span>
+                        </li>
+                        <li>
+                            <span class="check-num" aria-hidden="true">4</span>
+                            <span><strong>Proyek suara lokal Indonesia:</strong> Gunakan DMK Voice untuk versi Indonesia dengan potensi penghasilan maksimal sekitar 85 ribu rupiah.</span>
+                        </li>
+                        <li>
+                            <span class="check-num" aria-hidden="true">5</span>
+                            <span><strong>Jualan produk digital:</strong> Untuk jualan di dalam Indonesia pakai LYNK, sedangkan untuk pasar internasional pilih Gumroad dan Etsy.</span>
+                        </li>
+                        <li>
+                            <span class="check-num" aria-hidden="true">6</span>
+                            <span><strong>Kerja remote utama:</strong> Daftar dan kerjakan tugas di AIRTM, Turing, Mercor, uTest, SME Careers, Mindrift, dan micro1.</span>
+                        </li>
+                        <li>
+                            <span class="check-num" aria-hidden="true">7</span>
+                            <span><strong>Menulis novel dan cerita:</strong> Ubah hobi menulis cerita menjadi royalti melalui QuarterFull dan KBM Indonesia.</span>
+                        </li>
+                        <li>
+                            <span class="check-num" aria-hidden="true">8</span>
+                            <span><strong>Jualan foto dan microstock:</strong> Unggah karya foto, ilustrasi, atau video ke Shutterstock Contributor dan Adobe Stock Contributor.</span>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-links">
+                <a href="https://8xploit.github.io/nemo">Kapten Nemo</a>
+                <a href="#top">Ke Atas</a>
+                <a href="#shortcut-akun">Shortcut Akun</a>
+                <a href="#cara-kerja">Cara Kerja</a>
+                <a href="#urutan-praktik">Urutan Praktik</a>
+            </div>
+            <p class="footer-copy">Copyright &copy; 2026 Kapten Nemo &middot; 8XPLOIT</p>
+        </div>
+    </footer>
+
+    <button type="button" id="scrollTopBtn" class="scroll-top-btn" aria-label="Kembali ke atas halaman">
+        <span aria-hidden="true">&uarr;</span>
+        <span>Scroll ke Atas</span>
+    </button>
+
+    <script>
+        (function () {
+            "use strict";
+
+            // Mobile menu toggle with keyboard Escape support
+            const mobileMenuBtn = document.getElementById("mobileMenuBtn");
+            const mobileNavPanel = document.getElementById("mobileNavPanel");
+
+            function closeMobileMenu() {
+                if (!mobileMenuBtn || !mobileNavPanel) return;
+                mobileNavPanel.classList.remove("is-open");
+                mobileMenuBtn.setAttribute("aria-expanded", "false");
+            }
+
+            if (mobileMenuBtn && mobileNavPanel) {
+                mobileMenuBtn.addEventListener("click", function () {
+                    const isOpen = mobileNavPanel.classList.toggle("is-open");
+                    mobileMenuBtn.setAttribute("aria-expanded", String(isOpen));
+                });
+
+                mobileNavPanel.querySelectorAll("a").forEach(function (link) {
+                    link.addEventListener("click", closeMobileMenu);
+                });
+
+                document.addEventListener("keydown", function (event) {
+                    if (event.key === "Escape" && mobileNavPanel.classList.contains("is-open")) {
+                        closeMobileMenu();
+                        mobileMenuBtn.focus();
+                    }
+                });
+            }
+
+            // Bonus section reveal on clicking TUTORIAL REMOTE WORK
+            const bonusTriggers = document.querySelectorAll("[data-bonus-trigger]");
+            const bonusSection = document.getElementById("bonus-remote-work");
+            const mainBonusBtn = document.getElementById("mainBonusBtn");
+
+            function setBonusVisibility(shouldOpen, shouldScroll) {
+                if (!bonusSection) return;
+                bonusSection.hidden = !shouldOpen;
+
+                bonusTriggers.forEach(function (btn) {
+                    btn.setAttribute("aria-expanded", String(shouldOpen));
+                });
+
+                if (mainBonusBtn) {
+                    mainBonusBtn.textContent = shouldOpen
+                        ? "TUTUP TUTORIAL REMOTE WORK"
+                        : "TUTORIAL REMOTE WORK";
+                }
+
+                if (shouldOpen && shouldScroll) {
+                    bonusSection.scrollIntoView({ behavior: "smooth", block: "start" });
+                }
+            }
+
+            bonusTriggers.forEach(function (btn) {
+                btn.addEventListener("click", function () {
+                    closeMobileMenu();
+                    const isCurrentlyHidden = bonusSection.hidden;
+                    if (btn.id === "mainBonusBtn") {
+                        setBonusVisibility(isCurrentlyHidden, isCurrentlyHidden);
+                    } else {
+                        setBonusVisibility(true, true);
+                    }
+                });
+            });
+
+            // Starterpack category filter & search
+            const filterButtons = document.querySelectorAll(".filter-btn");
+            const starterSearch = document.getElementById("starterSearch");
+            const starterCards = document.querySelectorAll(".starter-card");
+            const starterEmptyState = document.getElementById("starterEmptyState");
+            let activeCategory = "all";
+
+            function applyStarterFilter() {
+                const query = starterSearch ? starterSearch.value.trim().toLowerCase() : "";
+                let visibleCount = 0;
+
+                starterCards.forEach(function (card) {
+                    const category = card.getAttribute("data-category") || "";
+                    const text = card.textContent.toLowerCase();
+                    const matchesCat = activeCategory === "all" || category === activeCategory;
+                    const matchesQuery = query === "" || text.includes(query);
+                    const show = matchesCat && matchesQuery;
+
+                    card.hidden = !show;
+                    if (show) visibleCount += 1;
+                });
+
+                if (starterEmptyState) {
+                    starterEmptyState.hidden = visibleCount > 0;
+                }
+            }
+
+            filterButtons.forEach(function (btn) {
+                btn.addEventListener("click", function () {
+                    activeCategory = btn.getAttribute("data-filter") || "all";
+                    filterButtons.forEach(function (other) {
+                        other.setAttribute("aria-pressed", String(other === btn));
+                    });
+                    applyStarterFilter();
+                });
+            });
+
+            if (starterSearch) {
+                starterSearch.addEventListener("input", applyStarterFilter);
+            }
+
+            // Scroll to top button visibility & action
+            const scrollTopBtn = document.getElementById("scrollTopBtn");
+
+            function updateScrollButton() {
+                if (!scrollTopBtn) return;
+                if (window.scrollY > 320) {
+                    scrollTopBtn.classList.add("is-visible");
+                } else {
+                    scrollTopBtn.classList.remove("is-visible");
+                }
+            }
+
+            if (scrollTopBtn) {
+                window.addEventListener("scroll", updateScrollButton, { passive: true });
+                updateScrollButton();
+
+                scrollTopBtn.addEventListener("click", function () {
+                    window.scrollTo({ top: 0, behavior: "smooth" });
+                });
+            }
+
+            // Smooth text & card reveal transition
+            const revealItems = document.querySelectorAll(".reveal-item");
+            const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+            if (prefersReducedMotion || !("IntersectionObserver" in window)) {
+                revealItems.forEach(function (el) {
+                    el.classList.add("is-revealed");
+                });
+            } else {
+                const observer = new IntersectionObserver(
+                    function (entries, obs) {
+                        entries.forEach(function (entry) {
+                            if (entry.isIntersecting) {
+                                entry.target.classList.add("is-revealed");
+                                obs.unobserve(entry.target);
+                            }
+                        });
+                    },
+                    { threshold: 0.1, rootMargin: "0px 0px -24px 0px" }
+                );
+
+                revealItems.forEach(function (el) {
+                    observer.observe(el);
+                });
+            }
+        })();
+    </script>
+</body>
+</html>
