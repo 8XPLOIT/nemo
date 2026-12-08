@@ -1,0 +1,1387 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Curriculum Vitae (@nemospiritgeek)</title>
+  <meta name="description" content="Curriculum Vitae of L. Moh. Banu Pebrianto - IT Professional &amp; Graphic Designer.">
+  <meta name="theme-color" content="#09090b">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-canvas: #09090b;
+      --bg-sheet: #111114;
+      --bg-sidebar: #17171c;
+      --bg-card: #19191f;
+      --bg-card-hover: #212129;
+      --bg-pill: #222229;
+      --bg-pill-hover: #2c2c36;
+      --bg-input: #141418;
+      --text-primary: #f4f4f5;
+      --text-secondary: #b8b8c2;
+      --text-muted: #9494a0;
+      --accent: #e11d48;
+      --accent-bright: #fb7185;
+      --accent-soft: rgba(225, 29, 72, 0.14);
+      --accent-border: rgba(225, 29, 72, 0.55);
+      --accent-pulse-start: rgba(225, 29, 72, 0.48);
+      --border-subtle: rgba(255, 255, 255, 0.11);
+      --border-strong: rgba(255, 255, 255, 0.22);
+      --sheet-shadow: 0 24px 60px rgba(0, 0, 0, 0.58), 0 4px 16px rgba(0, 0, 0, 0.36);
+      --btn-rim-top: rgba(255, 255, 255, 0.16);
+      --btn-rim-bottom: rgba(0, 0, 0, 0.35);
+      --sheen-color: rgba(255, 255, 255, 0.08);
+      --ripple-color: rgba(251, 113, 133, 0.28);
+      --glass-bg: rgba(28, 28, 35, 0.62);
+      --glass-bg-hover: rgba(38, 38, 48, 0.78);
+      --glass-border: rgba(255, 255, 255, 0.22);
+      --glass-highlight-top: rgba(255, 255, 255, 0.34);
+      --glass-highlight-bottom: rgba(255, 255, 255, 0.06);
+      --glass-shadow: 0 10px 28px rgba(0, 0, 0, 0.48), 0 2px 6px rgba(0, 0, 0, 0.32);
+      --glass-thumb-bg: linear-gradient(180deg, rgba(255, 255, 255, 0.16) 0%, rgba(255, 255, 255, 0.05) 100%);
+      --glass-thumb-border: rgba(255, 255, 255, 0.24);
+      --glass-thumb-icon: #fb7185;
+      --radius-sheet: 1.25rem;
+      --radius-card: 0.9rem;
+      --radius-pill: 9999px;
+      --ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
+      --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --focus-ring: #fb7185;
+    }
+
+    [data-theme="light"] {
+      --bg-canvas: #ececef;
+      --bg-sheet: #ffffff;
+      --bg-sidebar: #f5f5f7;
+      --bg-card: #fafafa;
+      --bg-card-hover: #f2f2f6;
+      --bg-pill: #e5e7eb;
+      --bg-pill-hover: #d8dce3;
+      --bg-input: #f8f8fa;
+      --text-primary: #111827;
+      --text-secondary: #374151;
+      --text-muted: #4b5563;
+      --accent: #be123c;
+      --accent-bright: #e11d48;
+      --accent-soft: rgba(190, 18, 60, 0.1);
+      --accent-border: rgba(190, 18, 60, 0.48);
+      --accent-pulse-start: rgba(190, 18, 60, 0.4);
+      --border-subtle: rgba(15, 23, 42, 0.12);
+      --border-strong: rgba(15, 23, 42, 0.22);
+      --sheet-shadow: 0 20px 50px rgba(15, 23, 42, 0.11), 0 4px 14px rgba(15, 23, 42, 0.06);
+      --btn-rim-top: rgba(255, 255, 255, 0.85);
+      --btn-rim-bottom: rgba(15, 23, 42, 0.08);
+      --sheen-color: rgba(255, 255, 255, 0.55);
+      --ripple-color: rgba(190, 18, 60, 0.2);
+      --glass-bg: rgba(255, 255, 255, 0.72);
+      --glass-bg-hover: rgba(255, 255, 255, 0.88);
+      --glass-border: rgba(15, 23, 42, 0.16);
+      --glass-highlight-top: rgba(255, 255, 255, 0.96);
+      --glass-highlight-bottom: rgba(15, 23, 42, 0.06);
+      --glass-shadow: 0 10px 26px rgba(15, 23, 42, 0.12), 0 2px 6px rgba(15, 23, 42, 0.07);
+      --glass-thumb-bg: linear-gradient(180deg, rgba(255, 255, 255, 0.95) 0%, rgba(241, 245, 249, 0.72) 100%);
+      --glass-thumb-border: rgba(15, 23, 42, 0.14);
+      --glass-thumb-icon: #be123c;
+      --focus-ring: #be123c;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: var(--font-sans);
+      font-size: 0.96rem;
+      line-height: 1.58;
+      color: var(--text-primary);
+      background-color: var(--bg-canvas);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+      transition: background-color 0.35s var(--ease-out-expo), color 0.35s var(--ease-out-expo);
+    }
+
+    a[href],
+    button {
+      cursor: pointer;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--focus-ring);
+      outline-offset: 3px;
+    }
+
+    @keyframes gateEnter {
+      from {
+        opacity: 0;
+        transform: translateY(16px) scale(0.98);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    @keyframes shakeError {
+      0%, 100% { transform: translateX(0); }
+      20% { transform: translateX(-8px); }
+      40% { transform: translateX(8px); }
+      60% { transform: translateX(-5px); }
+      80% { transform: translateX(5px); }
+    }
+
+    @keyframes pageReveal {
+      from {
+        opacity: 0;
+        transform: translateY(18px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes itemRise {
+      from {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes avatarPulse {
+      0% {
+        box-shadow:
+          0 0 0 3px var(--accent),
+          0 0 0 0 var(--accent-pulse-start),
+          0 12px 28px rgba(0, 0, 0, 0.42);
+      }
+      55% {
+        box-shadow:
+          0 0 0 3px var(--accent-bright),
+          0 0 0 13px rgba(225, 29, 72, 0),
+          0 14px 32px rgba(0, 0, 0, 0.48);
+      }
+      100% {
+        box-shadow:
+          0 0 0 3px var(--accent),
+          0 0 0 0 rgba(225, 29, 72, 0),
+          0 12px 28px rgba(0, 0, 0, 0.42);
+      }
+    }
+
+    @keyframes clickRipple {
+      from {
+        opacity: 0.9;
+        transform: translate(-50%, -50%) scale(0);
+      }
+      to {
+        opacity: 0;
+        transform: translate(-50%, -50%) scale(2.8);
+      }
+    }
+
+    /* Floating Top-Right Toolbar (Theme + Print when unlocked) */
+    .floating-controls {
+      position: fixed;
+      top: 0.9rem;
+      right: 0.9rem;
+      z-index: 90;
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+    }
+
+    /* Single Apple Glass full-pill theme control (R-10 dose cap: 1 element) */
+    .theme-toggle-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.55rem;
+      min-width: 44px;
+      min-height: 44px;
+      padding: 5px 15px 5px 5px;
+      border: 1px solid var(--glass-border);
+      border-radius: var(--radius-pill);
+      background: var(--glass-bg);
+      -webkit-backdrop-filter: blur(22px) saturate(185%);
+      backdrop-filter: blur(22px) saturate(185%);
+      box-shadow:
+        var(--glass-shadow),
+        inset 0 1px 0 var(--glass-highlight-top),
+        inset 0 -1px 0 var(--glass-highlight-bottom);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      transition:
+        background-color 0.25s var(--ease-out-expo),
+        border-color 0.25s var(--ease-out-expo),
+        transform 0.18s var(--ease-out-expo);
+    }
+
+    .theme-toggle-btn:hover {
+      background: var(--glass-bg-hover);
+      border-color: var(--accent-border);
+      transform: translateY(-1px);
+    }
+
+    .theme-toggle-btn:active {
+      transform: scale(0.96);
+    }
+
+    .theme-thumb {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 32px;
+      height: 32px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--glass-thumb-border);
+      background: var(--glass-thumb-bg);
+      box-shadow:
+        0 2px 6px rgba(0, 0, 0, 0.22),
+        inset 0 1px 0 var(--glass-highlight-top);
+      color: var(--glass-thumb-icon);
+      flex-shrink: 0;
+      transition: transform 0.35s var(--ease-out-expo), background 0.35s var(--ease-out-expo);
+    }
+
+    .theme-toggle-btn:hover .theme-thumb {
+      transform: rotate(14deg);
+    }
+
+    .print-pill-btn {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      min-width: 44px;
+      min-height: 44px;
+      padding: 0 1rem;
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-pill);
+      background: var(--bg-sheet);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.22);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      font-weight: 600;
+      transition:
+        border-color 0.22s var(--ease-out-expo),
+        background-color 0.22s var(--ease-out-expo),
+        transform 0.18s var(--ease-out-expo);
+    }
+
+    .print-pill-btn.is-visible {
+      display: inline-flex;
+    }
+
+    .print-pill-btn:hover {
+      border-color: var(--accent);
+      background: var(--bg-card-hover);
+      transform: translateY(-1px);
+    }
+
+    .print-pill-btn:active {
+      transform: scale(0.96);
+    }
+
+    /* Password Gate Screen */
+    .lock-screen {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 4.5rem 1.25rem 2rem;
+    }
+
+    .lock-screen[hidden] {
+      display: none;
+    }
+
+    .lock-card {
+      width: 100%;
+      max-width: 410px;
+      padding: 2.1rem 1.75rem 1.85rem;
+      border-radius: var(--radius-sheet);
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-sheet);
+      box-shadow: var(--sheet-shadow);
+      text-align: center;
+      animation: gateEnter 0.55s var(--ease-out-expo) both;
+      transition: background-color 0.35s var(--ease-out-expo), border-color 0.35s var(--ease-out-expo);
+    }
+
+    .lock-card.is-shaking {
+      animation: shakeError 0.38s ease-in-out;
+    }
+
+    .lock-icon-badge {
+      width: 56px;
+      height: 56px;
+      margin: 0 auto 1.1rem;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      color: var(--accent);
+    }
+
+    .lock-title {
+      margin: 0;
+      font-size: 1.3rem;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      color: var(--text-primary);
+    }
+
+    .lock-subtitle {
+      margin: 0.45rem 0 1.45rem;
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+    }
+
+    .lock-form {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+      text-align: left;
+    }
+
+    .lock-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+    }
+
+    .password-field-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    .lock-input {
+      width: 100%;
+      min-height: 48px;
+      padding: 0.75rem 3.2rem 0.75rem 1.15rem;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border-strong);
+      background: var(--bg-input);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      font-size: 0.95rem;
+      font-weight: 500;
+      transition: border-color 0.22s var(--ease-out-expo), box-shadow 0.22s var(--ease-out-expo);
+    }
+
+    .lock-input:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px var(--accent-soft);
+    }
+
+    .toggle-pass-btn {
+      position: absolute;
+      right: 4px;
+      width: 44px;
+      height: 44px;
+      border: none;
+      border-radius: var(--radius-pill);
+      background: transparent;
+      color: var(--text-secondary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .toggle-pass-btn:hover {
+      color: var(--text-primary);
+      background: var(--accent-soft);
+    }
+
+    .unlock-btn {
+      position: relative;
+      overflow: hidden;
+      width: 100%;
+      min-height: 48px;
+      margin-top: 0.2rem;
+      padding: 0.8rem 1.5rem;
+      border: 1px solid var(--accent-border);
+      border-radius: var(--radius-pill);
+      background: var(--accent);
+      box-shadow:
+        0 8px 20px rgba(225, 29, 72, 0.28),
+        inset 0 1px 0 rgba(255, 255, 255, 0.28);
+      color: #ffffff;
+      font-family: var(--font-sans);
+      font-size: 0.88rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      transition:
+        background-color 0.22s var(--ease-out-expo),
+        transform 0.18s var(--ease-out-expo),
+        box-shadow 0.22s var(--ease-out-expo);
+    }
+
+    .unlock-btn:hover {
+      background: var(--accent-bright);
+      transform: translateY(-1px);
+      box-shadow:
+        0 12px 24px rgba(225, 29, 72, 0.36),
+        inset 0 1px 0 rgba(255, 255, 255, 0.34);
+    }
+
+    .unlock-btn:active {
+      transform: translateY(1px) scale(0.985);
+    }
+
+    .lock-error {
+      min-height: 1.25rem;
+      margin: 0.1rem 0 0;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--accent-bright);
+      text-align: center;
+    }
+
+    /* Protected CV Container (Completely hidden until password succeeds) */
+    .cv-app {
+      display: none;
+      width: 100%;
+      padding: 4.5rem 1rem 3rem;
+    }
+
+    .cv-app.is-unlocked {
+      display: block;
+      animation: pageReveal 0.6s var(--ease-out-expo) both;
+    }
+
+    .cv-sheet {
+      width: 100%;
+      max-width: 960px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 310px 1fr;
+      border-radius: var(--radius-sheet);
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-sheet);
+      box-shadow: var(--sheet-shadow);
+      overflow: hidden;
+      transition:
+        background-color 0.35s var(--ease-out-expo),
+        border-color 0.35s var(--ease-out-expo),
+        box-shadow 0.35s var(--ease-out-expo);
+    }
+
+    /* Left Sidebar Column */
+    .cv-sidebar {
+      position: relative;
+      padding: 2.35rem 1.75rem 2.25rem;
+      background: var(--bg-sidebar);
+      border-right: 1px solid var(--border-subtle);
+      display: flex;
+      flex-direction: column;
+      gap: 1.65rem;
+      transition: background-color 0.35s var(--ease-out-expo), border-color 0.35s var(--ease-out-expo);
+    }
+
+    .cv-sidebar::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: var(--accent);
+    }
+
+    .profile-avatar-wrap {
+      display: flex;
+      justify-content: center;
+      padding-top: 0.25rem;
+    }
+
+    .profile-avatar {
+      width: 148px;
+      height: 148px;
+      border-radius: 50%;
+      overflow: hidden;
+      background: #0d0d10;
+      border: 3px solid var(--bg-sidebar);
+      box-shadow: 0 0 0 3px var(--accent), 0 12px 28px rgba(0, 0, 0, 0.42);
+      transition: transform 0.28s var(--ease-out-expo), border-color 0.35s var(--ease-out-expo);
+    }
+
+    .profile-avatar:hover {
+      transform: scale(1.04);
+    }
+
+    .profile-avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .sidebar-section {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    .section-heading {
+      margin: 0;
+      padding-bottom: 0.48rem;
+      border-bottom: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      font-size: 0.82rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-primary);
+    }
+
+    .heading-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .contact-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .contact-item {
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: flex-start;
+      gap: 0.7rem;
+      padding: 0.62rem 0.8rem;
+      border-radius: 0.85rem;
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-card);
+      color: var(--text-primary);
+      text-decoration: none;
+      transition:
+        background-color 0.22s var(--ease-out-expo),
+        border-color 0.22s var(--ease-out-expo),
+        transform 0.2s var(--ease-out-expo);
+    }
+
+    a.contact-item:hover,
+    a.contact-item:focus-visible {
+      background: var(--bg-card-hover);
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    a.contact-item:active {
+      transform: scale(0.985);
+    }
+
+    .contact-icon {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--accent-soft);
+      color: var(--accent);
+      flex-shrink: 0;
+      margin-top: 0.05rem;
+      transition: transform 0.22s var(--ease-out-expo), background-color 0.22s ease;
+    }
+
+    a.contact-item:hover .contact-icon {
+      transform: scale(1.08);
+    }
+
+    .contact-meta {
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .contact-label {
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      line-height: 1.25;
+    }
+
+    .contact-value {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      word-break: break-word;
+      line-height: 1.35;
+      margin-top: 0.1rem;
+    }
+
+    /* Round Apple-style skill pills */
+    .skills-cloud {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.48rem;
+    }
+
+    .skill-pill {
+      position: relative;
+      overflow: hidden;
+      display: inline-flex;
+      align-items: center;
+      padding: 0.42rem 0.88rem;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-pill);
+      box-shadow:
+        inset 0 1px 0 var(--btn-rim-top),
+        inset 0 -1px 0 var(--btn-rim-bottom);
+      color: var(--text-primary);
+      font-size: 0.77rem;
+      font-weight: 600;
+      line-height: 1.3;
+      transition:
+        background-color 0.22s var(--ease-out-expo),
+        border-color 0.22s var(--ease-out-expo),
+        transform 0.2s var(--ease-out-expo);
+    }
+
+    .skill-pill:hover {
+      background: var(--bg-pill-hover);
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    .language-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+    }
+
+    .language-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.55rem 0.9rem;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-card);
+      font-size: 0.82rem;
+      transition: border-color 0.22s ease, transform 0.2s var(--ease-out-expo);
+    }
+
+    .language-row:hover {
+      border-color: var(--accent-border);
+      transform: translateX(3px);
+    }
+
+    .language-name {
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .language-level {
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--accent-bright);
+    }
+
+    /* Right Main Content Column */
+    .cv-main {
+      padding: 2.35rem 2.25rem 2.35rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.85rem;
+    }
+
+    .cv-header {
+      padding-bottom: 1.35rem;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .cv-name {
+      margin: 0;
+      font-size: clamp(1.85rem, 3.8vw, 2.45rem);
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      line-height: 1.12;
+      text-transform: uppercase;
+      color: var(--text-primary);
+    }
+
+    .cv-name-accent {
+      color: var(--accent);
+    }
+
+    .cv-role-badge {
+      display: inline-flex;
+      align-items: center;
+      margin-top: 0.75rem;
+      padding: 0.42rem 1.05rem;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--accent-border);
+      background: var(--accent-soft);
+      color: var(--text-primary);
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+    }
+
+    .main-section {
+      display: flex;
+      flex-direction: column;
+      gap: 0.95rem;
+    }
+
+    .about-copy {
+      margin: 0;
+      font-size: 0.91rem;
+      line-height: 1.72;
+      color: var(--text-secondary);
+    }
+
+    .about-motto {
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .timeline-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+    }
+
+    .exp-card {
+      position: relative;
+      overflow: hidden;
+      padding: 1.05rem 1.2rem;
+      border-radius: var(--radius-card);
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-card);
+      transition:
+        background-color 0.24s var(--ease-out-expo),
+        border-color 0.24s var(--ease-out-expo),
+        transform 0.22s var(--ease-out-expo),
+        box-shadow 0.24s var(--ease-out-expo);
+    }
+
+    .exp-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(110deg, transparent 20%, var(--sheen-color) 50%, transparent 80%);
+      transform: translateX(-110%);
+      transition: transform 0.6s var(--ease-out-expo);
+      pointer-events: none;
+    }
+
+    .exp-card::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 18%;
+      bottom: 18%;
+      width: 3px;
+      border-radius: 0 3px 3px 0;
+      background: var(--accent);
+      opacity: 0;
+      transform: scaleY(0.4);
+      transition: opacity 0.22s var(--ease-out-expo), transform 0.22s var(--ease-out-expo);
+      pointer-events: none;
+    }
+
+    .exp-card:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--accent-border);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22);
+      transform: translateY(-2px);
+    }
+
+    .exp-card:hover::before {
+      transform: translateX(110%);
+    }
+
+    .exp-card:hover::after {
+      opacity: 1;
+      transform: scaleY(1);
+    }
+
+    .exp-top {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.45rem 0.85rem;
+    }
+
+    .exp-title {
+      margin: 0;
+      font-size: 0.94rem;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      color: var(--text-primary);
+    }
+
+    .exp-period {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.24rem 0.78rem;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--accent-border);
+      background: var(--accent-soft);
+      color: var(--text-primary);
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      white-space: nowrap;
+    }
+
+    .exp-org {
+      position: relative;
+      z-index: 1;
+      margin: 0.28rem 0 0.52rem;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--accent-bright);
+    }
+
+    .exp-desc {
+      position: relative;
+      z-index: 1;
+      margin: 0;
+      font-size: 0.86rem;
+      line-height: 1.62;
+      color: var(--text-secondary);
+    }
+
+    .cv-footer {
+      max-width: 960px;
+      margin: 1.35rem auto 0;
+      text-align: center;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .cv-footer p {
+      margin: 0;
+    }
+
+    /* Staggered animations when unlocked */
+    @media (prefers-reduced-motion: no-preference) {
+      .cv-app.is-unlocked .profile-avatar {
+        animation: avatarPulse 2.6s ease-in-out 0.45s infinite;
+      }
+
+      .cv-app.is-unlocked .reveal-item {
+        animation: itemRise 0.5s var(--ease-out-expo) calc(var(--stagger, 0) * 55ms) both;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    @media (max-width: 820px) {
+      .cv-sheet {
+        grid-template-columns: 1fr;
+      }
+
+      .cv-sidebar {
+        border-right: none;
+        border-bottom: 1px solid var(--border-subtle);
+        padding: 2rem 1.35rem 1.75rem;
+      }
+
+      .cv-main {
+        padding: 1.75rem 1.35rem 2rem;
+      }
+    }
+
+    @media print {
+      .floating-controls,
+      .lock-screen,
+      .cv-footer {
+        display: none !important;
+      }
+
+      body {
+        background: #ffffff !important;
+        color: #111827 !important;
+      }
+
+      .cv-app.is-unlocked {
+        display: block !important;
+        padding: 0 !important;
+      }
+
+      .cv-sheet {
+        box-shadow: none !important;
+        border: none !important;
+        max-width: 100% !important;
+        grid-template-columns: 280px 1fr !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="floating-controls">
+    <button
+      type="button"
+      class="print-pill-btn"
+      id="printCvBtn"
+      aria-label="Cetak atau simpan CV ke PDF"
+    >
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="6 9 6 2 18 2 18 9"/>
+        <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+        <rect x="6" y="14" width="12" height="8"/>
+      </svg>
+      <span>Cetak / PDF</span>
+    </button>
+
+    <button
+      type="button"
+      class="theme-toggle-btn"
+      id="themeToggle"
+      aria-label="Ubah tema warna"
+      aria-pressed="false"
+    >
+      <span class="theme-thumb" aria-hidden="true" id="themeIcon">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+        </svg>
+      </span>
+      <span id="themeLabel">Dark</span>
+    </button>
+  </div>
+
+  <!-- Password Lock Gate -->
+  <section class="lock-screen" id="lockScreen" aria-labelledby="lockHeading">
+    <div class="lock-card" id="lockCard">
+      <div class="lock-icon-badge" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+          <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+        </svg>
+      </div>
+      <h1 class="lock-title" id="lockHeading">Akses CV Terproteksi</h1>
+      <p class="lock-subtitle">Minta & Masukkan kata sandi untuk membuka Curriculum Vitae.</p>
+
+      <form class="lock-form" id="lockForm" novalidate>
+        
+        <div class="password-field-wrap">
+          <input
+            type="password"
+            id="cvPasswordInput"
+            class="lock-input"
+            placeholder="Ketik kata sandi..."
+            autocomplete="current-password"
+            required
+          >
+          <button
+            type="button"
+            class="toggle-pass-btn"
+            id="togglePassVisibility"
+            aria-label="Tampilkan atau sembunyikan kata sandi"
+            aria-pressed="false"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/>
+              <circle cx="12" cy="12" r="3"/>
+            </svg>
+          </button>
+        </div>
+
+        <button type="submit" class="unlock-btn" id="unlockSubmitBtn">Buka Dokumen CV</button>
+        <p class="lock-error" id="lockErrorMsg" role="alert" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Main Protected CV Content (Hidden & unmounted visually until unlocked) -->
+  <div class="cv-app" id="cvApp" hidden>
+    <main class="cv-sheet" id="mainCvSheet">
+      <!-- Left Column: Profile Photo, Contact Info, Professional Skills, Languages -->
+      <aside class="cv-sidebar" aria-label="Informasi Kontak dan Keahlian">
+        <div class="profile-avatar-wrap reveal-item" style="--stagger: 0;">
+          <div class="profile-avatar">
+  <img
+    src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgOyHc40uUxDor4NeQC-FQ-6domgoq1z-VbiCI583NgcEwtLyXQpG4aRguR4pIhBqIdKmNyKo0f8b8homnph51aUDytZixZMUh-eIFcu2EVvRCDoBRWCub0ZjNMfcXIqEQdlsglTHkq7CnkETJvDO9OcHYSqI1ZD2dJIH3DuRzO-jd8hV2sLFMDRcf0sa8/s1600/Image_6qi3ab6qi3ab6qi3.jpg?w=640&h=640&fit=crop&crop=face"
+    alt="Foto profil L. Moh. Banu Pebrianto"
+    width="148"
+    height="148"
+    fetchpriority="high"
+    referrerpolicy="no-referrer"
+  >
+</div>
+        </div>
+
+        <section class="sidebar-section reveal-item" style="--stagger: 1;" aria-labelledby="contactHeading">
+          <h2 class="section-heading" id="contactHeading">
+            <span class="heading-dot" aria-hidden="true"></span>
+            <span>CONTACT INFO</span>
+          </h2>
+
+          <ul class="contact-list">
+            <li>
+              <a class="contact-item" href="https://wa.me/6282339800565" target="_blank" rel="noopener noreferrer">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </span>
+                <span class="contact-meta">
+                  <span class="contact-label">PHONE</span>
+                  <span class="contact-value">+62 823-3980-0565</span>
+                </span>
+              </a>
+            </li>
+
+            <li>
+              <a class="contact-item" href="mailto:nemospiritgeek@proton.me">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="4" width="20" height="16" rx="2"/>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                  </svg>
+                </span>
+                <span class="contact-meta">
+                  <span class="contact-label">EMAIL</span>
+                  <span class="contact-value">nemospiritgeek@proton.me</span>
+                </span>
+              </a>
+            </li>
+
+            <li>
+              <a class="contact-item" href="https://www.linkedin.com/in/nemospiritgeek/" target="_blank" rel="noopener noreferrer">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                    <rect x="2" y="9" width="4" height="12"/>
+                    <circle cx="4" cy="4" r="2"/>
+                  </svg>
+                </span>
+                <span class="contact-meta">
+                  <span class="contact-label">LINKEDIN</span>
+                  <span class="contact-value">linkedin.com/in/nemospiritgeek/</span>
+                </span>
+              </a>
+            </li>
+
+            <li>
+              <div class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+                    <circle cx="12" cy="10" r="3"/>
+                  </svg>
+                </span>
+                <span class="contact-meta">
+                  <span class="contact-label">ADDRESS</span>
+                  <span class="contact-value">Central Lombok Regency, NTB, Indonesia</span>
+                </span>
+              </div>
+            </li>
+          </ul>
+        </section>
+
+        <section class="sidebar-section reveal-item" style="--stagger: 2;" aria-labelledby="skillsHeading">
+          <h2 class="section-heading" id="skillsHeading">
+            <span class="heading-dot" aria-hidden="true"></span>
+            <span>PROFESSIONAL SKILLS</span>
+          </h2>
+
+          <div class="skills-cloud">
+            <span class="skill-pill">IT Security</span>
+            <span class="skill-pill">Software Engineering</span>
+            <span class="skill-pill">Networking</span>
+            <span class="skill-pill">Hardware Technician</span>
+            <span class="skill-pill">Digital Marketing</span>
+            <span class="skill-pill">Adobe Photoshop</span>
+            <span class="skill-pill">Adobe Audition</span>
+            <span class="skill-pill">Machine Learning / AI</span>
+          </div>
+        </section>
+
+        <section class="sidebar-section reveal-item" style="--stagger: 3;" aria-labelledby="languagesHeading">
+          <h2 class="section-heading" id="languagesHeading">
+            <span class="heading-dot" aria-hidden="true"></span>
+            <span>LANGUAGES</span>
+          </h2>
+
+          <ul class="language-list">
+            <li class="language-row">
+              <span class="language-name">Indonesian</span>
+              <span class="language-level">Native</span>
+            </li>
+            <li class="language-row">
+              <span class="language-name">English</span>
+              <span class="language-level">Basic</span>
+            </li>
+          </ul>
+        </section>
+      </aside>
+
+      <!-- Right Column: Name, Title, About Me, Work Experience, Education -->
+      <div class="cv-main">
+        <header class="cv-header reveal-item" style="--stagger: 1;">
+          <h1 class="cv-name">
+            L. MOH.<br>
+            <span class="cv-name-accent">BANU PEBRIANTO</span>
+          </h1>
+          <div class="cv-role-badge">IT PROFESSIONAL &amp; GRAPHIC DESIGNER</div>
+        </header>
+
+        <section class="main-section reveal-item" style="--stagger: 2;" aria-labelledby="aboutHeading">
+          <h2 class="section-heading" id="aboutHeading">
+            <span class="heading-dot" aria-hidden="true"></span>
+            <span>ABOUT ME</span>
+          </h2>
+          <p class="about-copy">
+            Bachelor of Informatics Engineering from STMIK Lombok Praya. Experienced in IT Security, Software Engineering, Networking, Hardware Technician, Digital Marketing, Adobe Photoshop, Adobe Audition, and Machine Learning / AI Training. Active in Spiritual Exploration, Esotericism, Energy Healing, Supernatural, and Metaphysics. Combining technological discipline and consciousness to create innovative, ethical, and impactful mindfulness solutions for the world. <span class="about-motto">"Tech and Consciousness unite!"</span>
+          </p>
+        </section>
+
+        <section class="main-section reveal-item" style="--stagger: 3;" aria-labelledby="workHeading">
+          <h2 class="section-heading" id="workHeading">
+            <span class="heading-dot" aria-hidden="true"></span>
+            <span>WORK EXPERIENCE</span>
+          </h2>
+
+          <div class="timeline-stack">
+            <article class="exp-card">
+              <div class="exp-top">
+                <h3 class="exp-title">DIGITAL MARKETING &amp; GRAPHIC DESIGNER</h3>
+                <span class="exp-period">2020 - 2023</span>
+              </div>
+              <p class="exp-org">Anton Xiaomi Lombok | Praya City</p>
+              <p class="exp-desc">
+                Responsible for creating visual designs for promotional needs, brand identity, offline and online campaigns, and social media content utilizing adaptive and interactive digital marketing strategies.
+              </p>
+            </article>
+
+            <article class="exp-card">
+              <div class="exp-top">
+                <h3 class="exp-title">SOFTWARE &amp; HARDWARE TECHNICIAN</h3>
+                <span class="exp-period">2018 - 2020</span>
+              </div>
+              <p class="exp-org">Mataram IT | Mataram City</p>
+              <p class="exp-desc">
+                Handled heavy software and light hardware issues within the scope of professional installations, Windows / Linux operating system configurations, diagnostics, and troubleshooting.
+              </p>
+            </article>
+
+            <article class="exp-card">
+              <div class="exp-top">
+                <h3 class="exp-title">BACK OPERATOR &amp; RADIO ANNOUNCER</h3>
+                <span class="exp-period">2016 - 2018</span>
+              </div>
+              <p class="exp-org">Mandalika FM | Praya City</p>
+              <p class="exp-desc">
+                Multi-talented role as a behind-the-scenes production operator and live scheduled broadcaster. Edited audio content before live sessions utilizing technical and intuitive approaches.
+              </p>
+            </article>
+
+            <article class="exp-card">
+              <div class="exp-top">
+                <h3 class="exp-title">DIGITAL MARKETING &amp; GRAPHIC DESIGNER</h3>
+                <span class="exp-period">2013 - 2015</span>
+              </div>
+              <p class="exp-org">Freelance | Central Lombok</p>
+              <p class="exp-desc">
+                Responsible for creating visual designs for promotional needs, brand identity, offline and online campaigns, and social media content utilizing adaptive and interactive digital marketing strategies.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="main-section reveal-item" style="--stagger: 4;" aria-labelledby="educationHeading">
+          <h2 class="section-heading" id="educationHeading">
+            <span class="heading-dot" aria-hidden="true"></span>
+            <span>EDUCATION</span>
+          </h2>
+
+          <article class="exp-card">
+            <div class="exp-top">
+              <h3 class="exp-title">BACHELOR OF COMPUTER SCIENCE (S.KOM)</h3>
+              <span class="exp-period">Graduated Dec 2018</span>
+            </div>
+            <p class="exp-org">STMIK Lombok Praya</p>
+            <p class="exp-desc">
+              School of Informatics and Computer Management Comprehensive study.
+            </p>
+          </article>
+        </section>
+      </div>
+    </main>
+
+    <footer class="cv-footer">
+  <p>&copy; <span id="copyrightYear"></span> L. MOH. BANU PEBRIANTO (@nemospiritgeek) &bull; 8XPLOIT</p>
+</footer>
+  </div>
+
+  <script>
+    const copyrightYearEl = document.getElementById("copyrightYear");
+if (copyrightYearEl) {
+  copyrightYearEl.textContent = String(new Date().getFullYear());
+}
+    (function () {
+      const root = document.documentElement;
+      const themeToggle = document.getElementById("themeToggle");
+      const themeLabel = document.getElementById("themeLabel");
+      const themeIcon = document.getElementById("themeIcon");
+      const metaTheme = document.querySelector('meta[name="theme-color"]');
+
+      const sunSvg = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>';
+      const moonSvg = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>';
+
+      function applyTheme(theme) {
+        const isLight = theme === "light";
+        root.setAttribute("data-theme", isLight ? "light" : "dark");
+        themeToggle.setAttribute("aria-pressed", String(isLight));
+        themeLabel.textContent = isLight ? "Light" : "Dark";
+        themeIcon.innerHTML = isLight ? sunSvg : moonSvg;
+        if (metaTheme) {
+          metaTheme.setAttribute("content", isLight ? "#ececef" : "#09090b");
+        }
+        try {
+          localStorage.setItem("nemo_procv_theme", isLight ? "light" : "dark");
+        } catch (e) {}
+      }
+
+      let savedTheme = "dark";
+      try {
+        const stored = localStorage.getItem("nemo_procv_theme");
+        if (stored === "light" || stored === "dark") {
+          savedTheme = stored;
+        }
+      } catch (e) {}
+      applyTheme(savedTheme);
+
+      themeToggle.addEventListener("click", function () {
+        const current = root.getAttribute("data-theme");
+        applyTheme(current === "dark" ? "light" : "dark");
+      });
+
+      /* Password Gate Logic */
+      const lockScreen = document.getElementById("lockScreen");
+      const lockCard = document.getElementById("lockCard");
+      const lockForm = document.getElementById("lockForm");
+      const passwordInput = document.getElementById("cvPasswordInput");
+      const togglePassBtn = document.getElementById("togglePassVisibility");
+      const lockErrorMsg = document.getElementById("lockErrorMsg");
+      const cvApp = document.getElementById("cvApp");
+      const printCvBtn = document.getElementById("printCvBtn");
+
+      const expectedCodes = [110, 101, 109, 111, 49, 52, 52];
+
+      function verifyPassword(inputVal) {
+        if (inputVal.length !== expectedCodes.length) {
+          return false;
+        }
+        let diff = 0;
+        for (let i = 0; i < expectedCodes.length; i++) {
+          diff |= inputVal.charCodeAt(i) ^ expectedCodes[i];
+        }
+        return diff === 0;
+      }
+
+      function revealCvPage() {
+        lockScreen.setAttribute("hidden", "true");
+        cvApp.removeAttribute("hidden");
+        cvApp.classList.add("is-unlocked");
+        printCvBtn.classList.add("is-visible");
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+
+      togglePassBtn.addEventListener("click", function () {
+        const isPassword = passwordInput.getAttribute("type") === "password";
+        passwordInput.setAttribute("type", isPassword ? "text" : "password");
+        togglePassBtn.setAttribute("aria-pressed", String(isPassword));
+      });
+
+      passwordInput.addEventListener("input", function () {
+        if (lockErrorMsg.textContent) {
+          lockErrorMsg.textContent = "";
+        }
+      });
+
+      lockForm.addEventListener("submit", function (event) {
+        event.preventDefault();
+        const entered = passwordInput.value.trim();
+
+        if (verifyPassword(entered)) {
+          lockErrorMsg.textContent = "";
+          passwordInput.value = "";
+          revealCvPage();
+        } else {
+          lockErrorMsg.textContent = "Kata sandi salah. Silakan coba lagi.";
+          lockCard.classList.remove("is-shaking");
+          void lockCard.offsetWidth;
+          lockCard.classList.add("is-shaking");
+          passwordInput.focus();
+          passwordInput.select();
+        }
+      });
+
+      printCvBtn.addEventListener("click", function () {
+        window.print();
+      });
+
+      window.setTimeout(function () {
+        passwordInput.focus();
+      }, 120);
+    })();
+  </script>
+</body>
+</html>
