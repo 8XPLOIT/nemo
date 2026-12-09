@@ -1,0 +1,1471 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NemoBOT v.1.5.0 | Aplikasi Balas Otomatis WhatsApp (@nemospiritgeek)</title>
+  <meta name="description" content="Unduh NemoBOT v.1.5.0 - Aplikasi balas pesan WhatsApp otomatis di Android. Ringan, tanpa root, dan siap membalas chat pelanggan maupun kontak pribadi secara instan.">
+  <meta name="theme-color" content="#09090b">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-canvas: #09090b;
+      --bg-sheet: #111114;
+      --bg-sidebar: #17171c;
+      --bg-card: #19191f;
+      --bg-card-hover: #212129;
+      --bg-pill: #222229;
+      --bg-pill-hover: #2c2c36;
+      --bg-tab: #19191f;
+      --bg-tab-active: rgba(225, 29, 72, 0.16);
+      --text-primary: #f4f4f5;
+      --text-secondary: #b8b8c2;
+      --text-muted: #9494a0;
+      --accent: #e11d48;
+      --accent-bright: #fb7185;
+      --accent-soft: rgba(225, 29, 72, 0.14);
+      --accent-border: rgba(225, 29, 72, 0.55);
+      --accent-pulse-start: rgba(225, 29, 72, 0.48);
+      --border-subtle: rgba(255, 255, 255, 0.11);
+      --border-strong: rgba(255, 255, 255, 0.22);
+      --sheet-shadow: 0 24px 60px rgba(0, 0, 0, 0.58), 0 4px 16px rgba(0, 0, 0, 0.36);
+      --btn-rim-top: rgba(255, 255, 255, 0.16);
+      --btn-rim-bottom: rgba(0, 0, 0, 0.35);
+      --sheen-color: rgba(255, 255, 255, 0.08);
+      --glass-bg: rgba(28, 28, 35, 0.62);
+      --glass-bg-hover: rgba(38, 38, 48, 0.78);
+      --glass-border: rgba(255, 255, 255, 0.22);
+      --glass-highlight-top: rgba(255, 255, 255, 0.34);
+      --glass-highlight-bottom: rgba(255, 255, 255, 0.06);
+      --glass-shadow: 0 10px 28px rgba(0, 0, 0, 0.48), 0 2px 6px rgba(0, 0, 0, 0.32);
+      --glass-thumb-bg: linear-gradient(180deg, rgba(255, 255, 255, 0.16) 0%, rgba(255, 255, 255, 0.05) 100%);
+      --glass-thumb-border: rgba(255, 255, 255, 0.24);
+      --glass-thumb-icon: #fb7185;
+      --radius-sheet: 1.25rem;
+      --radius-card: 0.95rem;
+      --radius-pill: 9999px;
+      --ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
+      --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --focus-ring: #fb7185;
+    }
+
+    [data-theme="light"] {
+      --bg-canvas: #ececef;
+      --bg-sheet: #ffffff;
+      --bg-sidebar: #f5f5f7;
+      --bg-card: #fafafa;
+      --bg-card-hover: #f2f2f6;
+      --bg-pill: #e5e7eb;
+      --bg-pill-hover: #d8dce3;
+      --bg-tab: #f1f2f5;
+      --bg-tab-active: rgba(190, 18, 60, 0.12);
+      --text-primary: #111827;
+      --text-secondary: #374151;
+      --text-muted: #4b5563;
+      --accent: #be123c;
+      --accent-bright: #e11d48;
+      --accent-soft: rgba(190, 18, 60, 0.1);
+      --accent-border: rgba(190, 18, 60, 0.48);
+      --accent-pulse-start: rgba(190, 18, 60, 0.4);
+      --border-subtle: rgba(15, 23, 42, 0.12);
+      --border-strong: rgba(15, 23, 42, 0.22);
+      --sheet-shadow: 0 20px 50px rgba(15, 23, 42, 0.11), 0 4px 14px rgba(15, 23, 42, 0.06);
+      --btn-rim-top: rgba(255, 255, 255, 0.85);
+      --btn-rim-bottom: rgba(15, 23, 42, 0.08);
+      --sheen-color: rgba(255, 255, 255, 0.55);
+      --glass-bg: rgba(255, 255, 255, 0.72);
+      --glass-bg-hover: rgba(255, 255, 255, 0.88);
+      --glass-border: rgba(15, 23, 42, 0.16);
+      --glass-highlight-top: rgba(255, 255, 255, 0.96);
+      --glass-highlight-bottom: rgba(15, 23, 42, 0.06);
+      --glass-shadow: 0 10px 26px rgba(15, 23, 42, 0.12), 0 2px 6px rgba(15, 23, 42, 0.07);
+      --glass-thumb-bg: linear-gradient(180deg, rgba(255, 255, 255, 0.95) 0%, rgba(241, 245, 249, 0.72) 100%);
+      --glass-thumb-border: rgba(15, 23, 42, 0.14);
+      --glass-thumb-icon: #be123c;
+      --focus-ring: #be123c;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: var(--font-sans);
+      font-size: 0.96rem;
+      line-height: 1.6;
+      color: var(--text-primary);
+      background-color: var(--bg-canvas);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+      transition: background-color 0.35s var(--ease-out-expo), color 0.35s var(--ease-out-expo);
+    }
+
+    a[href],
+    button {
+      cursor: pointer;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--focus-ring);
+      outline-offset: 3px;
+    }
+
+    @keyframes pageReveal {
+      from {
+        opacity: 0;
+        transform: translateY(16px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes itemRise {
+      from {
+        opacity: 0;
+        transform: translateY(12px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes tabSwitch {
+      from {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes logoPulse {
+      0% {
+        box-shadow:
+          0 0 0 3px var(--accent),
+          0 0 0 0 var(--accent-pulse-start),
+          0 12px 28px rgba(0, 0, 0, 0.42);
+      }
+      55% {
+        box-shadow:
+          0 0 0 3px var(--accent-bright),
+          0 0 0 13px rgba(225, 29, 72, 0),
+          0 14px 32px rgba(0, 0, 0, 0.48);
+      }
+      100% {
+        box-shadow:
+          0 0 0 3px var(--accent),
+          0 0 0 0 rgba(225, 29, 72, 0),
+          0 12px 28px rgba(0, 0, 0, 0.42);
+      }
+    }
+
+    /* Single Apple Glass Theme Button */
+    .floating-theme-wrap {
+      position: fixed;
+      top: 0.85rem;
+      right: 0.85rem;
+      z-index: 90;
+    }
+
+    .theme-toggle-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.55rem;
+      min-width: 44px;
+      min-height: 44px;
+      padding: 5px 15px 5px 5px;
+      border: 1px solid var(--glass-border);
+      border-radius: var(--radius-pill);
+      background: var(--glass-bg);
+      -webkit-backdrop-filter: blur(22px) saturate(185%);
+      backdrop-filter: blur(22px) saturate(185%);
+      box-shadow:
+        var(--glass-shadow),
+        inset 0 1px 0 var(--glass-highlight-top),
+        inset 0 -1px 0 var(--glass-highlight-bottom);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      transition:
+        background-color 0.25s var(--ease-out-expo),
+        border-color 0.25s var(--ease-out-expo),
+        transform 0.18s var(--ease-out-expo);
+    }
+
+    .theme-toggle-btn:hover {
+      background: var(--glass-bg-hover);
+      border-color: var(--accent-border);
+      transform: translateY(-1px);
+    }
+
+    .theme-toggle-btn:active {
+      transform: scale(0.96);
+    }
+
+    .theme-thumb {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 32px;
+      height: 32px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--glass-thumb-border);
+      background: var(--glass-thumb-bg);
+      box-shadow:
+        0 2px 6px rgba(0, 0, 0, 0.22),
+        inset 0 1px 0 var(--glass-highlight-top);
+      color: var(--glass-thumb-icon);
+      flex-shrink: 0;
+      transition: transform 0.35s var(--ease-out-expo), background 0.35s var(--ease-out-expo);
+    }
+
+    .theme-toggle-btn:hover .theme-thumb {
+      transform: rotate(14deg);
+    }
+
+    /* Layout Container */
+    .page-shell {
+      width: 100%;
+      padding: 4.35rem 1rem 3rem;
+      animation: pageReveal 0.55s var(--ease-out-expo) both;
+    }
+
+    .app-sheet {
+      width: 100%;
+      max-width: 1020px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 300px 1fr;
+      border-radius: var(--radius-sheet);
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-sheet);
+      box-shadow: var(--sheet-shadow);
+      overflow: hidden;
+      transition:
+        background-color 0.35s var(--ease-out-expo),
+        border-color 0.35s var(--ease-out-expo),
+        box-shadow 0.35s var(--ease-out-expo);
+    }
+
+    /* Left Sidebar */
+    .app-sidebar {
+      position: relative;
+      padding: 2.2rem 1.55rem 2rem;
+      background: var(--bg-sidebar);
+      border-right: 1px solid var(--border-subtle);
+      display: flex;
+      flex-direction: column;
+      gap: 1.55rem;
+      transition: background-color 0.35s var(--ease-out-expo), border-color 0.35s var(--ease-out-expo);
+    }
+
+    .app-sidebar::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: var(--accent);
+    }
+
+    .app-identity {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.75rem;
+      text-align: center;
+    }
+
+    .app-icon-frame {
+      width: 132px;
+      height: 132px;
+      border-radius: 28px;
+      overflow: hidden;
+      background: #09090b;
+      border: 3px solid var(--bg-sidebar);
+      box-shadow: 0 0 0 3px var(--accent), 0 12px 28px rgba(0, 0, 0, 0.42);
+      transition: transform 0.28s var(--ease-out-expo);
+    }
+
+    .app-icon-frame:hover {
+      transform: scale(1.04);
+    }
+
+    .app-icon-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .app-version-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.34rem 0.92rem;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--accent-border);
+      background: var(--accent-soft);
+      color: var(--text-primary);
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+    }
+
+    .download-cta-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.55rem;
+      width: 100%;
+      min-height: 48px;
+      padding: 0.78rem 1.25rem;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--accent-border);
+      background: var(--accent);
+      box-shadow:
+        0 10px 22px rgba(225, 29, 72, 0.3),
+        inset 0 1px 0 rgba(255, 255, 255, 0.28);
+      color: #ffffff;
+      font-family: var(--font-sans);
+      font-size: 0.84rem;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      text-decoration: none;
+      transition:
+        background-color 0.22s var(--ease-out-expo),
+        transform 0.18s var(--ease-out-expo),
+        box-shadow 0.22s var(--ease-out-expo);
+    }
+
+    .download-cta-btn:hover {
+      background: var(--accent-bright);
+      transform: translateY(-2px);
+      box-shadow:
+        0 14px 26px rgba(225, 29, 72, 0.38),
+        inset 0 1px 0 rgba(255, 255, 255, 0.34);
+    }
+
+    .download-cta-btn:active {
+      transform: scale(0.98);
+    }
+
+    .sidebar-section {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .section-heading {
+      margin: 0;
+      padding-bottom: 0.48rem;
+      border-bottom: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      font-size: 0.82rem;
+      font-weight: 800;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: var(--text-primary);
+    }
+
+    .heading-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .info-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+    }
+
+    .info-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      padding: 0.55rem 0.82rem;
+      border-radius: var(--radius-card);
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-card);
+      font-size: 0.8rem;
+      transition: border-color 0.2s ease, transform 0.2s var(--ease-out-expo);
+    }
+
+    .info-row:hover {
+      border-color: var(--accent-border);
+      transform: translateX(2px);
+    }
+
+    .info-key {
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+
+    .info-val {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--accent-bright);
+      text-align: right;
+    }
+
+    .pills-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+
+    .round-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.38rem 0.82rem;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-pill);
+      box-shadow:
+        inset 0 1px 0 var(--btn-rim-top),
+        inset 0 -1px 0 var(--btn-rim-bottom);
+      color: var(--text-primary);
+      font-size: 0.75rem;
+      font-weight: 600;
+      line-height: 1.25;
+      transition:
+        background-color 0.2s var(--ease-out-expo),
+        border-color 0.2s var(--ease-out-expo),
+        transform 0.2s var(--ease-out-expo);
+    }
+
+    .round-pill:hover {
+      background: var(--bg-pill-hover);
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    /* Right Main Column */
+    .app-main {
+      padding: 2.2rem 2.05rem 2.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.55rem;
+      min-width: 0;
+    }
+
+    .app-hero {
+      padding-bottom: 1.35rem;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .app-title {
+      margin: 0;
+      font-size: clamp(1.75rem, 3.8vw, 2.35rem);
+      font-weight: 800;
+      letter-spacing: 0.01em;
+      line-height: 1.15;
+      color: var(--text-primary);
+    }
+
+    .app-title-accent {
+      color: var(--accent);
+    }
+
+    .hero-tagline {
+      margin: 0.65rem 0 0;
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      line-height: 1.6;
+    }
+
+    .badges-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-top: 0.95rem;
+    }
+
+    .meta-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.3rem 0.78rem;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-pill);
+      color: var(--text-primary);
+      font-size: 0.74rem;
+      font-weight: 700;
+    }
+
+    .meta-pill.is-accent {
+      border-color: var(--accent-border);
+      background: var(--accent-soft);
+      color: var(--accent-bright);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.7rem;
+      margin-top: 1.15rem;
+    }
+
+    .btn-primary-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      min-height: 46px;
+      padding: 0.68rem 1.4rem;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--accent-border);
+      background: var(--accent);
+      box-shadow:
+        0 8px 20px rgba(225, 29, 72, 0.25),
+        inset 0 1px 0 rgba(255, 255, 255, 0.28);
+      color: #ffffff;
+      font-family: var(--font-sans);
+      font-size: 0.84rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition:
+        background-color 0.22s var(--ease-out-expo),
+        transform 0.18s var(--ease-out-expo);
+    }
+
+    .btn-primary-pill:hover {
+      background: var(--accent-bright);
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      min-height: 46px;
+      padding: 0.65rem 1.2rem;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border-strong);
+      background: var(--bg-pill);
+      box-shadow:
+        inset 0 1px 0 var(--btn-rim-top),
+        inset 0 -1px 0 var(--btn-rim-bottom);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      font-size: 0.81rem;
+      font-weight: 700;
+      transition:
+        background-color 0.2s var(--ease-out-expo),
+        border-color 0.2s var(--ease-out-expo),
+        transform 0.18s var(--ease-out-expo);
+    }
+
+    .btn-secondary-pill:hover {
+      background: var(--bg-pill-hover);
+      border-color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    /* User-Friendly Tabs */
+    .user-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+
+    .user-tab-btn {
+      min-height: 42px;
+      padding: 0.48rem 1rem;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-tab);
+      color: var(--text-secondary);
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      font-weight: 700;
+      transition:
+        background-color 0.2s var(--ease-out-expo),
+        border-color 0.2s var(--ease-out-expo),
+        color 0.2s var(--ease-out-expo),
+        transform 0.18s var(--ease-out-expo);
+    }
+
+    .user-tab-btn:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--accent-border);
+      color: var(--text-primary);
+      transform: translateY(-1px);
+    }
+
+    .user-tab-btn.is-active {
+      background: var(--bg-tab-active);
+      border-color: var(--accent);
+      color: var(--text-primary);
+    }
+
+    .user-panel {
+      display: none;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .user-panel.is-active {
+      display: flex;
+      animation: tabSwitch 0.35s var(--ease-out-expo) both;
+    }
+
+    .content-block {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    .body-copy {
+      margin: 0;
+      font-size: 0.92rem;
+      line-height: 1.68;
+      color: var(--text-secondary);
+    }
+
+    .body-copy strong {
+      color: var(--text-primary);
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.85rem;
+    }
+
+    .feature-card {
+      position: relative;
+      overflow: hidden;
+      padding: 1.05rem 1.2rem;
+      border-radius: var(--radius-card);
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-card);
+      transition:
+        background-color 0.24s var(--ease-out-expo),
+        border-color 0.24s var(--ease-out-expo),
+        transform 0.22s var(--ease-out-expo),
+        box-shadow 0.24s var(--ease-out-expo);
+    }
+
+    .feature-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(110deg, transparent 20%, var(--sheen-color) 50%, transparent 80%);
+      transform: translateX(-110%);
+      transition: transform 0.6s var(--ease-out-expo);
+      pointer-events: none;
+    }
+
+    .feature-card::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 18%;
+      bottom: 18%;
+      width: 3px;
+      border-radius: 0 3px 3px 0;
+      background: var(--accent);
+      opacity: 0;
+      transform: scaleY(0.4);
+      transition: opacity 0.22s var(--ease-out-expo), transform 0.22s var(--ease-out-expo);
+      pointer-events: none;
+    }
+
+    .feature-card:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--accent-border);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22);
+      transform: translateY(-2px);
+    }
+
+    .feature-card:hover::before {
+      transform: translateX(110%);
+    }
+
+    .feature-card:hover::after {
+      opacity: 1;
+      transform: scaleY(1);
+    }
+
+    .step-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.22rem 0.68rem;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--accent-border);
+      background: var(--accent-soft);
+      color: var(--accent-bright);
+      font-size: 0.72rem;
+      font-weight: 800;
+      margin-bottom: 0.45rem;
+    }
+
+    .card-heading {
+      margin: 0 0 0.45rem;
+      font-size: 0.94rem;
+      font-weight: 800;
+      color: var(--text-primary);
+    }
+
+    .clean-list {
+      margin: 0.35rem 0 0;
+      padding-left: 1.15rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.48rem;
+      font-size: 0.87rem;
+      line-height: 1.62;
+      color: var(--text-secondary);
+    }
+
+    .clean-list strong {
+      color: var(--text-primary);
+    }
+
+    .tag-inline {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.12rem 0.42rem;
+      border-radius: 0.38rem;
+      background: var(--bg-pill);
+      color: var(--accent-bright);
+    }
+
+    /* Responsive Tables (stacks cleanly as cards on small phones) */
+    .table-wrap {
+      width: 100%;
+      border-radius: var(--radius-card);
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-card);
+      overflow: hidden;
+    }
+
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.85rem;
+      text-align: left;
+    }
+
+    .data-table th,
+    .data-table td {
+      padding: 0.75rem 0.9rem;
+      border-bottom: 1px solid var(--border-subtle);
+      vertical-align: top;
+    }
+
+    .data-table th {
+      background: var(--bg-sidebar);
+      font-size: 0.76rem;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--text-primary);
+    }
+
+    .data-table td {
+      color: var(--text-secondary);
+      line-height: 1.55;
+    }
+
+    .data-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .app-footer {
+      max-width: 1020px;
+      margin: 1.35rem auto 0;
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .app-footer p {
+      margin: 0.2rem 0;
+    }
+
+    .app-footer strong {
+      color: var(--text-secondary);
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .app-icon-frame {
+        animation: logoPulse 2.6s ease-in-out 0.45s infinite;
+      }
+
+      .reveal-item {
+        animation: itemRise 0.5s var(--ease-out-expo) calc(var(--stagger, 0) * 55ms) both;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    /* Tablet & Mobile Breakpoints */
+    @media (max-width: 860px) {
+      .app-sheet {
+        grid-template-columns: 1fr;
+      }
+
+      .app-sidebar {
+        border-right: none;
+        border-bottom: 1px solid var(--border-subtle);
+        padding: 1.9rem 1.35rem 1.65rem;
+      }
+
+      .app-main {
+        padding: 1.75rem 1.35rem 2rem;
+      }
+
+      .cards-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .page-shell {
+        padding: 4.1rem 0.7rem 2.25rem;
+      }
+
+      .app-sidebar {
+        padding: 1.65rem 1.1rem 1.45rem;
+      }
+
+      .app-main {
+        padding: 1.45rem 1.1rem 1.75rem;
+      }
+
+      .hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .btn-primary-pill,
+      .btn-secondary-pill {
+        width: 100%;
+      }
+
+      .user-tabs {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.45rem;
+      }
+
+      .user-tab-btn {
+        width: 100%;
+        padding: 0.5rem 0.65rem;
+        font-size: 0.77rem;
+        text-align: center;
+      }
+
+      /* Mobile Card-Table Layout so no horizontal scrolling is ever needed */
+      .table-wrap {
+        border: none;
+        background: transparent;
+      }
+
+      .data-table,
+      .data-table thead,
+      .data-table tbody,
+      .data-table tr,
+      .data-table td {
+        display: block;
+        width: 100%;
+      }
+
+      .data-table thead {
+        display: none;
+      }
+
+      .data-table tr {
+        margin-bottom: 0.65rem;
+        border-radius: var(--radius-card);
+        border: 1px solid var(--border-subtle);
+        background: var(--bg-card);
+        padding: 0.75rem 0.9rem;
+      }
+
+      .data-table tr:last-child {
+        margin-bottom: 0;
+      }
+
+      .data-table td {
+        padding: 0.22rem 0;
+        border-bottom: none;
+      }
+
+      .data-table td:first-child {
+        font-size: 0.9rem;
+        margin-bottom: 0.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="floating-theme-wrap">
+    <button
+      type="button"
+      class="theme-toggle-btn"
+      id="themeToggle"
+      aria-label="Ubah tema tampilan"
+      aria-pressed="false"
+    >
+      <span class="theme-thumb" aria-hidden="true" id="themeIcon">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+        </svg>
+      </span>
+      <span id="themeLabel">Dark</span>
+    </button>
+  </div>
+
+  <div class="page-shell">
+    <main class="app-sheet" id="nemobotApp">
+      <!-- Left Sidebar: App Icon, Quick Download & Highlights -->
+      <aside class="app-sidebar" aria-label="Ringkasan dan Unduhan NemoBOT">
+        <div class="app-identity reveal-item" style="--stagger: 0;">
+          <div class="app-icon-frame">
+            <img
+              src="data:image/webp;base64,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"
+              alt="Ikon Aplikasi NemoBOT v.1.5.0"
+              width="132"
+              height="132"
+              fetchpriority="high"
+            >
+          </div>
+          <span class="app-version-pill">NemoBOT v.1.5.0 &bull; Gratis</span>
+        </div>
+
+        <div class="reveal-item" style="--stagger: 1;">
+          <a
+            href="https://www.mediafire.com/file/8u4se10ewczpg5b/NemoBOT-forWhatsApp-v1.5.0.apk/file"
+            class="download-cta-btn"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="7 10 12 15 17 10"/>
+              <line x1="12" y1="15" x2="12" y2="3"/>
+            </svg>
+            <span>Download APK (v1.5.0)</span>
+          </a>
+        </div>
+
+        <section class="sidebar-section reveal-item" style="--stagger: 2;" aria-labelledby="appInfoHeading">
+          <h2 class="section-heading" id="appInfoHeading">
+            <span class="heading-dot" aria-hidden="true"></span>
+            <span>INFO APLIKASI</span>
+          </h2>
+
+          <ul class="info-list">
+            <li class="info-row">
+              <span class="info-key">Versi Terbaru</span>
+              <span class="info-val">v.1.5.0</span>
+            </li>
+            <li class="info-row">
+              <span class="info-key">Perangkat</span>
+              <span class="info-val">Android 7.0 ke atas</span>
+            </li>
+            <li class="info-row">
+              <span class="info-key">Mendukung</span>
+              <span class="info-val">WA Biasa &amp; WA Business</span>
+            </li>
+            <li class="info-row">
+              <span class="info-key">Akses Root</span>
+              <span class="info-val">Tidak Perlu Root</span>
+            </li>
+            <li class="info-row">
+              <span class="info-key">Koneksi Server</span>
+              <span class="info-val">100% Mandiri di HP</span>
+            </li>
+          </ul>
+        </section>
+
+        <section class="sidebar-section reveal-item" style="--stagger: 3;" aria-labelledby="benefitHeading">
+          <h2 class="section-heading" id="benefitHeading">
+            <span class="heading-dot" aria-hidden="true"></span>
+            <span>KEUNGGULAN UTAMA</span>
+          </h2>
+
+          <div class="pills-group">
+            <span class="round-pill">Balas Otomatis 24 Jam</span>
+            <span class="round-pill">Anti-Spam Cerdas</span>
+            <span class="round-pill">Pilih Kontak Langsung</span>
+            <span class="round-pill">Menu Angka Berjenjang</span>
+            <span class="round-pill">Variasi Balasan Acak</span>
+            <span class="round-pill">Hemat Baterai</span>
+            <span class="round-pill">Import CSV &amp; JSON</span>
+          </div>
+        </section>
+      </aside>
+
+      <!-- Right Main Content: Simple Download + Detailed User Functional Guide -->
+      <div class="app-main">
+        <header class="app-hero reveal-item" style="--stagger: 1;">
+          <h1 class="app-title">
+            Nemo<span class="app-title-accent">BOT</span> untuk WhatsApp
+          </h1>
+          <p class="hero-tagline">
+            Asisten balas pesan otomatis untuk <strong>WhatsApp Personal</strong> dan <strong>WhatsApp Business</strong>. Cukup pasang di HP Android Anda, atur kata kunci balasan, dan biarkan NemoBOT melayani pelanggan maupun pesan masuk secara otomatis kapan saja.
+          </p>
+
+          <div class="badges-row" aria-label="Keunggulan Singkat">
+            <span class="meta-pill is-accent">Versi 1.5.0 Terbaru</span>
+            <span class="meta-pill">Tanpa Root</span>
+            <span class="meta-pill">Privasi Aman di Perangkat</span>
+            <span class="meta-pill">WA &amp; WA Business</span>
+          </div>
+
+          <div class="hero-actions">
+            <a
+              href="https://www.mediafire.com/file/8u4se10ewczpg5b/NemoBOT-forWhatsApp-v1.5.0.apk/file"
+              class="btn-primary-pill"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+              <span>Unduh NemoBOT v1.5.0 APK</span>
+            </a>
+
+            <button
+              type="button"
+              class="btn-secondary-pill"
+              id="copyApkBtn"
+            >
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+              </svg>
+              <span id="copyApkLabel">Salin Link Download</span>
+            </button>
+          </div>
+        </header>
+
+        <nav class="user-tabs reveal-item" style="--stagger: 2;" aria-label="Pilih Panduan Fitur">
+          <button type="button" class="user-tab-btn is-active" data-tab="ringkasan">Cara Kerja &amp; Kegunaan</button>
+          <button type="button" class="user-tab-btn" data-tab="fitur">Detail Semua Fungsi</button>
+          <button type="button" class="user-tab-btn" data-tab="panduan">Cara Pasang &amp; Pakai</button>
+          <button type="button" class="user-tab-btn" data-tab="pembaruan">Apa yang Baru</button>
+        </nav>
+
+        <!-- TAB 1: Cara Kerja & Kegunaan -->
+        <section class="user-panel is-active" id="panel-ringkasan" aria-label="Cara Kerja dan Kegunaan NemoBOT">
+          <div class="content-block">
+            <h2 class="section-heading">
+              <span class="heading-dot" aria-hidden="true"></span>
+              <span>Apa Itu NemoBOT?</span>
+            </h2>
+            <p class="body-copy">
+              <strong>NemoBOT</strong> adalah aplikasi pembalas pesan otomatis untuk <strong>WhatsApp Biasa</strong> maupun <strong>WhatsApp Business</strong> yang berjalan langsung dari sistem notifikasi HP Android Anda. Anda tidak perlu melakukan <em>root</em>, tidak perlu menyewa server, dan pesan Anda tidak dikirim ke pihak ketiga mana pun.
+            </p>
+            <p class="body-copy">
+              Tampilan aplikasinya hadir dalam balutan warna <strong>Hitam Pekat &amp; Merah Solid</strong> yang nyaman di mata, ringan, hemat baterai, serta tetap siaga membalas pesan di latar belakang meskipun layar HP sedang mati.
+            </p>
+          </div>
+
+          <div class="content-block">
+            <h2 class="section-heading">
+              <span class="heading-dot" aria-hidden="true"></span>
+              <span>Bagaimana NemoBOT Menjaga Balasan Tetap Rapi &amp; Anti-Spam?</span>
+            </h2>
+            <p class="body-copy">
+              Setiap kali ada pesan WhatsApp baru masuk, NemoBOT menyaringnya melalui 4 tahap perlindungan otomatis agar tidak salah balas atau mengirim pesan berulang-ulang:
+            </p>
+
+            <div class="cards-grid">
+              <article class="feature-card">
+                <span class="step-badge">TAHAP 1</span>
+                <h3 class="card-heading">Membaca Pesan Baru Saja</h3>
+                <ul class="clean-list">
+                  <li>Hanya memantau notifikasi resmi dari WhatsApp Personal &amp; WhatsApp Business.</li>
+                  <li>Mengabaikan ringkasan notifikasi sistem maupun pesan lama yang sudah lewat lebih dari 12 detik.</li>
+                  <li>Hanya memproses pesan terbaru yang benar-benar baru dikirim oleh lawan chat.</li>
+                </ul>
+              </article>
+
+              <article class="feature-card">
+                <span class="step-badge">TAHAP 2</span>
+                <h3 class="card-heading">Mencegah Balas Dobel &amp; Anti-Loop</h3>
+                <ul class="clean-list">
+                  <li>Tidak akan pernah membalas pesan yang Anda ketik sendiri.</li>
+                  <li>Mencegah bot membalas ulang teks balasannya sendiri.</li>
+                  <li>Memiliki jeda aman cepat per pengirim, sehingga saat puluhan pelanggan chat bersamaan semuanya tetap terlayani rapi.</li>
+                </ul>
+              </article>
+
+              <article class="feature-card">
+                <span class="step-badge">TAHAP 3</span>
+                <h3 class="card-heading">Seleksi Chat Pribadi, Grup &amp; Kontak</h3>
+                <ul class="clean-list">
+                  <li>Mengecek apakah aturan berlaku untuk chat pribadi, grup WhatsApp, atau keduanya.</li>
+                  <li>Kontak yang masuk daftar <strong>Kontak Diabaikan</strong> langsung dilewati dan tidak akan dibalas.</li>
+                  <li>Otomatis mengenali format nomor telepon Indonesia maupun nama kontak yang tersimpan di HP.</li>
+                </ul>
+              </article>
+
+              <article class="feature-card">
+                <span class="step-badge">TAHAP 4</span>
+                <h3 class="card-heading">Menyesuaikan Nama &amp; Mengirim Balasan</h3>
+                <ul class="clean-list">
+                  <li>Mencocokkan pesan dari atas ke bawah dan langsung berhenti pada aturan pertama yang cocok.</li>
+                  <li>Otomatis mengisi nama pengirim ke dalam teks balasan jika Anda memakai variabel nama.</li>
+                  <li>Menunggu sesuai jeda detik mengetik yang Anda atur sebelum mengirimkan balasan.</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- TAB 2: Detail Semua Fungsi -->
+        <section class="user-panel" id="panel-fitur" aria-label="Detail Semua Fungsi NemoBOT">
+          <div class="content-block">
+            <h2 class="section-heading">
+              <span class="heading-dot" aria-hidden="true"></span>
+              <span>1. Lima Cara Mencocokkan Kata Kunci Pesan</span>
+            </h2>
+            <p class="body-copy">
+              Anda bisa menggabungkan beberapa kata kunci sekaligus dalam satu aturan menggunakan tanda <span class="tag-inline">//</span> (contoh: <span class="tag-inline">halo // assalamualaikum // permisi</span>) dan memilih 5 jenis pencocokan berikut:
+            </p>
+
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Jenis Pencocokan</th>
+                    <th>Fungsi &amp; Contoh Penggunaan</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Persis Sama (Exact Match)</strong></td>
+                    <td>Membalas hanya jika pesan masuk sama persis dengan kata kunci (huruf besar/kecil tidak berpengaruh). Contoh: <span class="tag-inline">assalamualaikum // info paket</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Mirip / Salah Ketik (Similarity)</strong></td>
+                    <td>Tetap membalas meskipun pengirim sedikit salah ketik (tingkat kemiripan minimal 80% untuk kata minimal 3 huruf), sehingga ketikan 1 huruf seperti <span class="tag-inline">p</span> tidak salah memicu balasan.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Mengandung Kata / Pola (Pattern)</strong></td>
+                    <td>Gunakan tanda bintang <span class="tag-inline">*</span> untuk menangkap kata di tengah kalimat. Contoh: <span class="tag-inline">*harga* // *ongkir*</span> akan membalas pesan apa pun yang berisi kata harga atau ongkir.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Pola Khusus (Expert RegEx)</strong></td>
+                    <td>Cocok untuk memeriksa format kode tertentu secara ketat, misalnya nomor pesanan seperti <span class="tag-inline">^ORDER-[0-9]{4}$</span>.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Pesan Sambutan (Welcome Message)</strong></td>
+                    <td>Otomatis menyapa orang baru yang pertama kali menghubungi Anda (aktif kembali setelah 24 jam per kontak).</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="content-block">
+            <h2 class="section-heading">
+              <span class="heading-dot" aria-hidden="true"></span>
+              <span>2. Kirim Banyak Balasan Sekaligus atau Acak</span>
+            </h2>
+            <article class="feature-card">
+              <p class="body-copy">
+                Di halaman pembuatan aturan, tekan tombol <span class="tag-inline">+ Tambah Pesan</span> untuk menyiapkan beberapa variasi jawaban dalam satu aturan:
+              </p>
+              <ul class="clean-list">
+                <li><strong>Mode 1 (Satu Balasan):</strong> Hanya mengirimkan kotak balasan pertama.</li>
+                <li><strong>Mode All (Kirim Beruntun):</strong> Mengirimkan seluruh kotak pesan satu per satu sebagai gelembung chat terpisah dengan jeda detik yang bisa Anda atur sendiri.</li>
+                <li><strong>Mode Random (Balasan Acak):</strong> Memilih salah satu variasi jawaban secara acak setiap kali ada pesan masuk, sehingga balasan terasa lebih luwes dan tidak seperti robot kaku.</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="content-block">
+            <h2 class="section-heading">
+              <span class="heading-dot" aria-hidden="true"></span>
+              <span>3. Atur Penerima, Kontak Spesifik &amp; Kontak Diabaikan</span>
+            </h2>
+            <article class="feature-card">
+              <ul class="clean-list">
+                <li><strong>Pilih Chat Pribadi atau Grup:</strong> Tentukan apakah aturan hanya membalas <strong>Chat Personal</strong>, <strong>Grup WhatsApp</strong>, atau <strong>Semua</strong>. Tersedia juga sakelar utama di layar depan untuk mematikan/menyalakan balasan grup kapan saja.</li>
+                <li><strong>Kontak Diabaikan (Blacklist):</strong> Pilih anggota keluarga, atasan, atau nomor tertentu agar tidak pernah dibalas otomatis oleh bot.</li>
+                <li><strong>Kontak Spesifik (Whitelist):</strong> Batasi agar aturan tertentu hanya membalas kontak pilihan saja (biarkan kosong jika ingin membalas semua orang).</li>
+                <li><strong>Pilih Langsung dari Buku Telepon (<span class="tag-inline">+ Pilih Kontak</span>):</strong> Cari nama atau nomor telepon dari daftar kontak HP Anda, centang beberapa kontak sekaligus dengan penghitung otomatis <span class="tag-inline">Terapkan (N)</span>, dan sistem otomatis mengenali nomor awalan <span class="tag-inline">08</span>, <span class="tag-inline">62</span>, maupun <span class="tag-inline">+62</span>.</li>
+                <li><strong>Jeda Waktu Mengetik (Delay MIN - MAX):</strong> Atur jeda tunggu dalam detik sebelum bot membalas agar terlihat natural.</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="content-block">
+            <h2 class="section-heading">
+              <span class="heading-dot" aria-hidden="true"></span>
+              <span>4. Menu Angka Interaktif, Cadangan Data &amp; Siaga 24 Jam</span>
+            </h2>
+            <div class="cards-grid">
+              <article class="feature-card">
+                <h3 class="card-heading">Menu Angka Berjenjang (Submenu)</h3>
+                <ul class="clean-list">
+                  <li>Buat layanan informasi otomatis seperti ketik <strong>1</strong> untuk Daftar Harga, ketik <strong>2</strong> untuk Cara Order, dan seterusnya tanpa batas tingkat.</li>
+                  <li>Sesi menu disimpan terpisah untuk masing-masing pengirim selama 15 menit, sehingga pilihan menu antar pelanggan tidak akan tertukar.</li>
+                </ul>
+              </article>
+
+              <article class="feature-card">
+                <h3 class="card-heading">Cadangkan &amp; Pindahkan Aturan (CSV / JSON)</h3>
+                <ul class="clean-list">
+                  <li><strong>Import &amp; Export CSV:</strong> Mendukung penuh file aturan format <em>AutoResponder.AI</em> sehingga daftar balasan lama Anda bisa langsung dipindahkan.</li>
+                  <li><strong>Backup JSON:</strong> Simpan seluruh pengaturan dan struktur menu ke file cadangan agar mudah dipulihkan kapan saja.</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+
+          <div class="content-block">
+            <h2 class="section-heading">
+              <span class="heading-dot" aria-hidden="true"></span>
+              <span>5. Kode Otomatis untuk Menyebut Nama Pengirim</span>
+            </h2>
+            <p class="body-copy">
+              Sisipkan kode berikut di dalam teks balasan agar NemoBOT otomatis menyesuaikan isi pesan dengan data pengirim:
+            </p>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Kode Variabel</th>
+                    <th>Hasil Saat Terkirim ke WhatsApp</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><span class="tag-inline">%first_name%</span></td>
+                    <td>Otomatis diganti menjadi <strong>nama depan</strong> pengirim pesan.</td>
+                  </tr>
+                  <tr>
+                    <td><span class="tag-inline">%name%</span> atau <span class="tag-inline">{name}</span></td>
+                    <td>Otomatis diganti menjadi <strong>nama lengkap kontak</strong> atau nama grup.</td>
+                  </tr>
+                  <tr>
+                    <td><span class="tag-inline">%message%</span></td>
+                    <td>Mengutip kembali <strong>isi pesan</strong> yang dikirim oleh pengirim.</td>
+                  </tr>
+                  <tr>
+                    <td><span class="tag-inline">%message_512%</span></td>
+                    <td>Mengutip isi pesan pengirim (dibatasi maksimal 512 karakter agar tetap ringkas).</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- TAB 3: Cara Pasang & Pakai -->
+        <section class="user-panel" id="panel-panduan" aria-label="Cara Pasang dan Menggunakan NemoBOT di HP Android">
+          <div class="content-block">
+            <h2 class="section-heading">
+              <span class="heading-dot" aria-hidden="true"></span>
+              <span>Langkah Mudah Memasang &amp; Mengaktifkan NemoBOT</span>
+            </h2>
+            <p class="body-copy">
+              Ikuti 6 langkah singkat berikut setelah mengunduh file <strong>NemoBOT-forWhatsApp-v1.5.0.apk</strong> agar bot berjalan lancar tanpa henti di HP Android Anda:
+            </p>
+
+            <article class="feature-card">
+              <ol class="clean-list">
+                <li><strong>Pasang Aplikasi:</strong> Buka file APK yang sudah diunduh lalu pilih <strong>Instal</strong> (izinkan pemasangan dari sumber browser Anda jika diminta).</li>
+                <li><strong>Berikan Izin Akses Notifikasi:</strong> Buka aplikasi <strong>NemoBOT</strong>, lalu ketuk tombol merah <strong>Aktifkan Izin Akses Notifikasi</strong>.</li>
+                <li><strong>Nyalakan Sakelar NemoBOT:</strong> Di halaman pengaturan HP yang terbuka, cari <strong>NemoBOT Notification Listener</strong> lalu geser sakelar hingga aktif.
+                  <ul class="clean-list">
+                    <li><em>Khusus pengguna HP Xiaomi / Redmi / POCO (HyperOS / MIUI):</em> Jika sakelar berwarna abu-abu dan tidak bisa diklik, buka <strong>Setelan &gt; Aplikasi &gt; Kelola aplikasi &gt; NemoBOT &gt; ikon titik tiga (&vellip;) di pojok kanan atas &gt; Izinkan setelan terbatas</strong>, lalu aktifkan kembali akses notifikasinya.</li>
+                  </ul>
+                </li>
+                <li><strong>Pastikan Status Aktif Muncul:</strong> Kembali ke aplikasi NemoBOT, pastikan sakelar <strong>Aktifkan NemoBOT</strong> menyala dan muncul ikon kecil NemoBOT dengan tulisan <strong>NemoBOT Aktif</strong> di bilah notifikasi atas layar.</li>
+                <li><strong>Bebaskan dari Pembatasan Baterai:</strong> Ketuk tombol <strong>Izinkan Berjalan di Latar Belakang (Bebas Baterai)</strong> lalu pilih <strong>Tanpa pembatasan</strong>, serta kunci aplikasi NemoBOT di layar <em>Recent Apps</em> agar tidak ditutup otomatis oleh sistem HP.</li>
+                <li><strong>Mulai Buat Balasan Otomatis:</strong> Ketuk tombol <strong>+ Tambah</strong> untuk menulis kata kunci dan balasan baru, atau ketuk <strong>Import</strong> jika sudah memiliki file aturan CSV / JSON.</li>
+              </ol>
+            </article>
+          </div>
+        </section>
+
+        <!-- TAB 4: Apa yang Baru -->
+        <section class="user-panel" id="panel-pembaruan" aria-label="Catatan Pembaruan Aplikasi NemoBOT">
+          <div class="content-block">
+            <h2 class="section-heading">
+              <span class="heading-dot" aria-hidden="true"></span>
+              <span>Catatan Pembaruan Versi</span>
+            </h2>
+
+            <article class="feature-card">
+              <span class="step-badge">VERSI 1.5.0 (TERBARU)</span>
+              <h3 class="card-heading">Penghitung Kontak Real-Time &amp; Penyempurnaan Versi</h3>
+              <ul class="clean-list">
+                <li>Jumlah kontak yang dipilih pada tombol <strong>Terapkan (N)</strong> kini langsung berubah secara otomatis saat Anda mencentang, menghapus centang, maupun mencari nama/nomor di kolom pencarian kontak.</li>
+                <li>Pembaruan tampilan versi aplikasi ke <strong>v.1.5.0</strong> di seluruh halaman dan file cadangan.</li>
+              </ul>
+            </article>
+
+            <article class="feature-card">
+              <span class="step-badge">VERSI 1.4.9</span>
+              <h3 class="card-heading">Tampilan Notifikasi Bersih &amp; Pencocokan Nomor Lebih Akurat</h3>
+              <ul class="clean-list">
+                <li>Notifikasi status berjalan kini tampil ringkas dengan tulisan <strong>NemoBOT Aktif</strong> dan ikon khusus di bilah status atas layar.</li>
+                <li>Pencocokan kontak kini otomatis mengenali baik nama kontak tersimpan maupun variasi nomor telepon (<strong>+62</strong>, <strong>62</strong>, maupun <strong>08</strong>).</li>
+              </ul>
+            </article>
+
+            <article class="feature-card">
+              <span class="step-badge">VERSI 1.4.8 - 1.4.4</span>
+              <h3 class="card-heading">Pilih Kontak Telepon, Layanan Latar Belakang Tangguh &amp; Multi-Balasan</h3>
+              <ul class="clean-list">
+                <li>Penambahan tombol <strong>+ Pilih Kontak</strong> langsung dari daftar kontak HP.</li>
+                <li>Peningkatan kecepatan respon saat banyak orang mengirim pesan bersamaan tanpa saling bertabrakan.</li>
+                <li>Dukungan 5 cara pencocokan pesan, balasan beruntun/acak, menu angka berjenjang, serta layanan siaga otomatis saat HP dinyalakan ulang.</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="app-footer">
+      <p><strong>NemoBOT v.1.5.0 untuk WhatsApp &bull; 8XPLOIT</strong></p>
+      <p>&copy; <span id="copyrightYear"></span> <strong>Kapten Nemo (@nemospiritgeek)</strong></p>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const themeToggle = document.getElementById("themeToggle");
+      const themeLabel = document.getElementById("themeLabel");
+      const themeIcon = document.getElementById("themeIcon");
+      const metaTheme = document.querySelector('meta[name="theme-color"]');
+
+      const sunSvg = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>';
+      const moonSvg = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>';
+
+      function applyTheme(theme) {
+        const isLight = theme === "light";
+        root.setAttribute("data-theme", isLight ? "light" : "dark");
+        themeToggle.setAttribute("aria-pressed", String(isLight));
+        themeLabel.textContent = isLight ? "Light" : "Dark";
+        themeIcon.innerHTML = isLight ? sunSvg : moonSvg;
+        if (metaTheme) {
+          metaTheme.setAttribute("content", isLight ? "#ececef" : "#09090b");
+        }
+        try {
+          localStorage.setItem("nemo_nemobot_theme", isLight ? "light" : "dark");
+        } catch (e) {}
+      }
+
+      let savedTheme = "dark";
+      try {
+        const stored = localStorage.getItem("nemo_nemobot_theme");
+        if (stored === "light" || stored === "dark") {
+          savedTheme = stored;
+        }
+      } catch (e) {}
+      applyTheme(savedTheme);
+
+      themeToggle.addEventListener("click", function () {
+        const current = root.getAttribute("data-theme");
+        applyTheme(current === "dark" ? "light" : "dark");
+      });
+
+      /* Dynamic copyright year */
+      const copyrightYearEl = document.getElementById("copyrightYear");
+      if (copyrightYearEl) {
+        copyrightYearEl.textContent = String(new Date().getFullYear());
+      }
+
+      /* User Tab Navigation */
+      const tabButtons = document.querySelectorAll(".user-tab-btn");
+      const panels = document.querySelectorAll(".user-panel");
+
+      tabButtons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const targetId = "panel-" + btn.getAttribute("data-tab");
+
+          tabButtons.forEach(function (b) {
+            b.classList.remove("is-active");
+          });
+          btn.classList.add("is-active");
+
+          panels.forEach(function (panel) {
+            if (panel.id === targetId) {
+              panel.classList.add("is-active");
+            } else {
+              panel.classList.remove("is-active");
+            }
+          });
+        });
+      });
+
+      /* Copy MediaFire APK Link */
+      const copyApkBtn = document.getElementById("copyApkBtn");
+      const copyApkLabel = document.getElementById("copyApkLabel");
+      const downloadUrl = "https://www.mediafire.com/file/8u4se10ewczpg5b/NemoBOT-forWhatsApp-v1.5.0.apk/file";
+
+      if (copyApkBtn && copyApkLabel) {
+        copyApkBtn.addEventListener("click", function () {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(downloadUrl).then(function () {
+              copyApkLabel.textContent = "Link Tersalin";
+              window.setTimeout(function () {
+                copyApkLabel.textContent = "Salin Link Download";
+              }, 1800);
+            }).catch(function () {});
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
