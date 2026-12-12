@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>NemoAI v1.8.8 | Auto-Responder WhatsApp &amp; Asisten Google Gemini AI untuk Android (@nemospiritgeek)</title>
-  <meta name="description" content="NemoAI v1.8.8 - Aplikasi balas otomatis WhatsApp dan WhatsApp Business dengan Google Gemini AI di Android. Tanpa root, semua arsitektur Android, hanya Rp Rp 15.000.">
+  <meta name="description" content="NemoAI v1.8.8 - Aplikasi balas otomatis WhatsApp dan WhatsApp Business dengan Google Gemini AI di Android 5.0 ke atas. Tanpa root, semua arsitektur Android, hanya Rp 15.000.">
   <meta name="theme-color" content="#09090b">
   <link rel="icon" href="https://i.ibb.co.com/xt4tQcdB/logo-bot-gemini.png">
   <meta property="og:title" content="NemoAI v1.8.8 - Auto-Responder WhatsApp & Gemini AI">
@@ -1054,7 +1054,7 @@
           <h2 class="section-heading" id="appInfoHeading"><span class="heading-dot" aria-hidden="true"></span><span>INFO APLIKASI</span></h2>
           <ul class="info-list">
             <li class="info-row"><span class="info-key">Versi Terbaru</span><span class="info-val">v.1.8.8</span></li>
-            <li class="info-row"><span class="info-key">Perangkat</span><span class="info-val">Android 7.0 ke atas</span></li>
+            <li class="info-row"><span class="info-key">Perangkat</span><span class="info-val">Android 5.0 ke atas</span></li>
             <li class="info-row"><span class="info-key">Arsitektur</span><span class="info-val">Semua (ARM &amp; x86)</span></li>
             <li class="info-row"><span class="info-key">Mendukung</span><span class="info-val">WA Biasa &amp; WA Business</span></li>
             <li class="info-row"><span class="info-key">Mesin AI</span><span class="info-val">Google Gemini</span></li>
@@ -1122,7 +1122,7 @@
             <h2 class="section-heading"><span class="heading-dot" aria-hidden="true"></span><span>Apa Itu NemoAI?</span></h2>
             <p class="body-copy"><strong>NemoAI</strong> adalah aplikasi pembalas pesan otomatis untuk <strong>WhatsApp Personal</strong>, <strong>WhatsApp Business</strong>, dan varian WhatsApp lainnya. Aplikasi ini memakai fitur resmi sistem Android (<em>Notification Listener</em> dan <em>RemoteInput</em>) untuk membaca notifikasi pesan masuk lalu mengirim balasan langsung dari HP Anda. Tidak perlu root, tidak perlu emulator, dan tidak perlu menyewa server.</p>
             <p class="body-copy">Anda bisa membalas dengan dua cara: <strong>aturan kata kunci</strong> (balasan tetap yang Anda tulis sendiri) atau <strong>asisten Google Gemini AI</strong> yang menjawab sesuai daftar layanan, harga, dan aturan yang Anda tetapkan. Keduanya bisa dipakai bersamaan dalam satu daftar aturan.</p>
-            <p class="body-copy">Tampilannya hitam pekat dengan aksen merah solid, ringan, dan tetap siaga di latar belakang meskipun layar HP mati atau terkunci.</p>
+            <p class="body-copy">Tampilannya hitam pekat dengan aksen merah solid, ringan, dan tetap siaga di latar belakang meskipun layar HP mati atau terkunci. Ikon aplikasinya pun kini lebih rapi, dengan logo robot yang tidak lagi menempel ke tepi bingkai.</p>
           </div>
 
           <div class="content-block">
@@ -1223,6 +1223,7 @@
             <p class="body-copy">Jika model utama kebanjiran permintaan (<em>High Demand</em>, galat HTTP <span class="tag-inline">429</span> atau <span class="tag-inline">503</span>, atau status <em>overloaded</em>), NemoAI mencoba ulang dengan jeda yang makin panjang (<em>exponential backoff</em>). Bila masih gagal, aplikasi berpindah ke model cadangan berikut secara berurutan:</p>
             <div class="chain" role="list" aria-label="Urutan model cadangan">
               <span class="chain-step is-first" role="listitem">gemini-3.5-flash-lite</span><span class="chain-sep" aria-hidden="true">&rsaquo;</span>
+              <span class="chain-step" role="listitem">gemini-2.5-flash-lite</span><span class="chain-sep" aria-hidden="true">&rsaquo;</span>
               <span class="chain-step" role="listitem">gemini-2.5-flash</span><span class="chain-sep" aria-hidden="true">&rsaquo;</span>
               <span class="chain-step" role="listitem">gemini-3-flash-preview</span><span class="chain-sep" aria-hidden="true">&rsaquo;</span>
               <span class="chain-step" role="listitem">gemini-3.8-flash</span>
@@ -1241,7 +1242,7 @@
         <section class="user-panel" id="panel-fitur" aria-label="Detail Semua Fungsi NemoAI">
           <div class="content-block">
             <h2 class="section-heading"><span class="heading-dot" aria-hidden="true"></span><span>1. Lima Cara Mencocokkan Kata Kunci Pesan</span></h2>
-            <p class="body-copy">Gabungkan beberapa kata kunci dalam satu aturan dengan pemisah <span class="tag-inline">//</span>, contoh: <span class="tag-inline">halo // assalamualaikum // permisi</span>. Aturan dievaluasi dari atas ke bawah dan <strong>berhenti di aturan pertama yang cocok</strong>, jadi tidak terjadi balasan berantai.</p>
+            <p class="body-copy">Gabungkan beberapa kata kunci dalam satu aturan dengan pemisah <span class="tag-inline">//</span>, contoh: <span class="tag-inline">halo // assalamualaikum // permisi</span>. Aturan dievaluasi dari atas ke bawah dan <strong>berhenti di aturan pertama yang cocok</strong>, jadi tidak terjadi balasan berantai. Di editor aturan, <strong>hanya satu jenis pencocokan yang tercentang</strong> pada satu waktu, termasuk saat Anda membuka aturan hasil impor CSV atau JSON.</p>
             <div class="table-wrap">
               <table class="data-table">
                 <thead><tr><th>Jenis Pencocokan</th><th>Fungsi &amp; Contoh Penggunaan</th></tr></thead>
@@ -1347,7 +1348,7 @@
               </article>
               <article class="feature-card">
                 <h3 class="card-heading">Kompatibel AutoResponder.AI (CSV)</h3>
-                <p class="body-copy">Ekspor dan impor 16 kolom standar AutoResponder.AI. Konfigurasi AI ikut tersimpan di baris khusus sehingga bisa dipulihkan saat file CSV diimpor kembali.</p>
+                <p class="body-copy">Ekspor dan impor 16 kolom standar AutoResponder.AI. Balasan yang terdiri dari beberapa baris tetap utuh saat diekspor dan diimpor kembali, dan konfigurasi AI ikut tersimpan di baris khusus sehingga bisa dipulihkan saat file CSV diimpor.</p>
               </article>
             </div>
           </div>
@@ -1360,7 +1361,7 @@
             <p class="body-copy">Setelah pembelian, ikuti langkah berikut agar NemoAI berjalan lancar di HP Android Anda:</p>
             <article class="feature-card">
               <ol class="clean-list">
-                <li><strong>Pasang aplikasi:</strong> buka file APK lalu pilih <strong>Instal</strong>. Izinkan pemasangan dari sumber browser atau file manager Anda bila diminta.</li>
+                <li><strong>Pasang aplikasi:</strong> buka file APK lalu pilih <strong>Instal</strong>. Izinkan pemasangan dari sumber browser atau file manager Anda bila diminta. Bila sebelumnya Anda memasang versi lama dan ikonnya belum berubah, hapus lalu pasang ulang, karena sebagian launcher menyimpan ikon lama.</li>
                 <li><strong>Berikan izin akses notifikasi:</strong> buka NemoAI lalu ketuk tombol aktivasi izin akses notifikasi.</li>
                 <li><strong>Nyalakan sakelar NemoAI:</strong> di halaman pengaturan yang terbuka, cari NemoAI lalu geser sakelarnya hingga aktif.
                   <ul class="clean-list">
@@ -1380,7 +1381,7 @@
               <table class="data-table">
                 <thead><tr><th>Kebutuhan</th><th>Keterangan</th></tr></thead>
                 <tbody>
-                  <tr><td><strong>Sistem operasi</strong></td><td>Android 7.0 ke atas.</td></tr>
+                  <tr><td><strong>Sistem operasi</strong></td><td>Android 5.0 (Lollipop) ke atas.</td></tr>
                   <tr><td><strong>Arsitektur prosesor</strong></td><td>Mendukung semua arsitektur Android: ARM 32-bit (armeabi-v7a), ARM 64-bit (arm64-v8a), x86, dan x86_64.</td></tr>
                   <tr><td><strong>Aplikasi WhatsApp</strong></td><td>WhatsApp (<span class="tag-inline">com.whatsapp</span>) dan WhatsApp Business (<span class="tag-inline">com.whatsapp.w4b</span>)</td></tr>
                   <tr><td><strong>Izin yang dipakai</strong></td><td>Akses notifikasi, kontak (untuk memilih nomor/nama), WakeLock, dan jalan otomatis saat HP menyala.</td></tr>
@@ -1413,7 +1414,7 @@
             <h2 class="section-heading"><span class="heading-dot" aria-hidden="true"></span><span>Pertanyaan yang Sering Diajukan</span></h2>
             <div class="faq-stack">
               <details class="faq-item"><summary>Apakah HP saya perlu di-root?</summary><div class="faq-body"><p class="body-copy">Tidak. NemoAI memakai fitur resmi Android, tanpa root, emulator, atau server tambahan.</p></div></details>
-              <details class="faq-item"><summary>HP dengan prosesor apa yang didukung?</summary><div class="faq-body"><p class="body-copy">Semua arsitektur Android: ARM 32-bit, ARM 64-bit, x86, dan x86_64. Syaratnya Android 7.0 atau lebih baru.</p></div></details>
+              <details class="faq-item"><summary>HP dengan prosesor apa yang didukung?</summary><div class="faq-body"><p class="body-copy">Semua arsitektur Android: ARM 32-bit, ARM 64-bit, x86, dan x86_64. Syaratnya Android 5.0 atau lebih baru.</p></div></details>
               <details class="faq-item"><summary>Bisa dipakai di WhatsApp Business?</summary><div class="faq-body"><p class="body-copy">Bisa. NemoAI mendukung WhatsApp Personal, WhatsApp Business, dan varian WhatsApp lain seperti Dual Apps.</p></div></details>
               <details class="faq-item"><summary>Apakah harus memakai AI?</summary><div class="faq-body"><p class="body-copy">Tidak. Aturan kata kunci biasa bisa dipakai sendiri tanpa AI. Gemini AI bersifat tambahan dan memerlukan API Key Google AI Studio serta koneksi internet.</p></div></details>
               <details class="faq-item"><summary>Apakah pesan saya dikirim ke pihak lain?</summary><div class="faq-body"><p class="body-copy">Aturan kata kunci biasa diproses langsung di HP Anda. Jika sebuah aturan memakai Gemini AI, isi pesan yang diproses AI dikirim ke layanan Google Gemini lewat API Key Anda.</p></div></details>
@@ -1421,6 +1422,7 @@
               <details class="faq-item"><summary>Masih membalas saat layar HP mati?</summary><div class="faq-body"><p class="body-copy">Ya. Layanan latar belakang dan WakeLock menjaga NemoAI tetap siaga. Agar maksimal, bebaskan aplikasi dari pembatasan baterai dan kunci di Recent Apps.</p></div></details>
               <details class="faq-item"><summary>Bagaimana setelah HP restart?</summary><div class="faq-body"><p class="body-copy">NemoAI menjalankan layanannya lagi dan meminta Android menyambungkan ulang listener notifikasi secara otomatis.</p></div></details>
               <details class="faq-item"><summary>Bisa memindahkan aturan dari AutoResponder.AI?</summary><div class="faq-body"><p class="body-copy">Bisa. Impor file CSV AutoResponder.AI. Format kolomnya kompatibel, termasuk 5 mode pencocokan.</p></div></details>
+              <details class="faq-item"><summary>Setelah impor backup, kenapa dulu ada dua pilihan pencocokan yang tampak tercentang?</summary><div class="faq-body"><p class="body-copy">Itu hanya masalah tampilan di editor aturan, dan sudah diperbaiki di versi ini. Data aturan Anda tidak berubah. Sekarang hanya satu jenis pencocokan yang tercentang saat aturan dibuka.</p></div></details>
               <details class="faq-item"><summary>Apakah bisa membalas grup WhatsApp?</summary><div class="faq-body"><p class="body-copy">Bisa. Setiap aturan punya cakupan Personal, Grup, atau Semua, dan ada sakelar utama di layar depan untuk menyalakan atau mematikan balasan grup kapan saja.</p></div></details>
               <details class="faq-item"><summary>Bagaimana kalau banyak orang chat bersamaan?</summary><div class="faq-body"><p class="body-copy">Setiap pengirim diproses terpisah (kunci, jeda, dan sesi menu), jadi balasan antar pelanggan tidak bertabrakan atau tertukar.</p></div></details>
               <details class="faq-item"><summary>Apakah bot bisa membalas dirinya sendiri sampai berulang?</summary><div class="faq-body"><p class="body-copy">Tidak. NemoAI mengenali pesan Anda sendiri dan teks balasan bot terakhir pada chat yang sama, lalu menolak memprosesnya lagi.</p></div></details>
@@ -1436,12 +1438,16 @@
             <h2 class="section-heading"><span class="heading-dot" aria-hidden="true"></span><span>Catatan Pembaruan Versi</span></h2>
             <article class="feature-card">
               <span class="step-badge">VERSI 1.8.8 (TERBARU)</span>
-              <h3 class="card-heading">Auto-Fallback Multi-Model, Balasan Cadangan &amp; Variabel Real-Time</h3>
+              <h3 class="card-heading">Auto-Fallback Multi-Model, Balasan Cadangan, Variabel Real-Time &amp; Penyempurnaan</h3>
               <ul class="clean-list">
-                <li>Rantai model Gemini otomatis dengan <em>retry</em> berjeda makin panjang saat server padat (<span class="tag-inline">429</span> / <span class="tag-inline">503</span>).</li>
+                <li>Rantai 5 model Gemini otomatis dengan <em>retry</em> berjeda makin panjang saat server padat (<span class="tag-inline">429</span> / <span class="tag-inline">503</span>).</li>
                 <li><strong>Balasan Cadangan Otomatis</strong> saat semua model Gemini sibuk, lengkap dengan pengaturan dan pratinjau di dialog Google AI Studio, serta tersimpan di backup JSON/CSV.</li>
                 <li><strong>19 variabel real-time</strong> (baterai, nama chat, ID chat, hari, tanggal, jam, dan lainnya) beserta tombol <em>chip</em> sisip cepat di editor aturan.</li>
                 <li>WakeLock yang diperkuat pada layanan utama dan penerima boot agar balasan stabil saat layar mati atau terkunci.</li>
+                <li><strong>Ikon aplikasi lebih rapi:</strong> logo robot diperkecil sehingga ada ruang kosong di sekeliling dan tidak lagi hampir menyentuh tepi bingkai, baik di Android 8.0 ke atas maupun di Android versi lama.</li>
+                <li><strong>Perbaikan editor aturan:</strong> pilihan jenis pencocokan tidak lagi tampak tercentang ganda saat membuka aturan hasil impor CSV/JSON atau aturan lama.</li>
+                <li><strong>Ekspor/impor lebih andal:</strong> penanganan baris baru, tanda kutip, dan karakter khusus pada file CSV dirapikan sehingga balasan multi-baris tetap utuh setelah dipindahkan.</li>
+                <li>Perbaikan menyeluruh pada penulisan teks dan pola di kode aplikasi sehingga proses build berjalan bersih.</li>
               </ul>
             </article>
             <article class="feature-card">
